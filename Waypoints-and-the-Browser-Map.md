@@ -4,7 +4,7 @@ Mark authored destinations without loading distant chunks or replacing your map 
 
 ### Choose a marker mode
 
-Open a quest’s **Map marker** settings. From objectives uses supported objective locations and nearby loaded entity matches. Fixed destination stores a dimension and coordinates, with shortcuts for your position or targeted block. No marker disables the quest’s destinations.
+In a quest’s **Details → Quest map marker**, choose **From objectives** to use a supported objective location or a nearby loaded entity. **Fixed destination** stores a dimension and coordinates, with shortcuts for your position or targeted block. **No marker** hides the quest’s destinations.
 
 Only **visible, unlocked, unfinished quests** supply markers. Tracking is not required. Creator drafts and simulated player previews do not publish live destinations. Completing a quest removes its marker.
 
@@ -14,7 +14,7 @@ A fixed destination can point to a dungeon, boss arena or quest giver beyond loa
 
 ### Optional terrain-map integrations
 
-Supported JourneyMap and Xaero integrations display compact quest markers and group nearby destinations. On supported full-screen map versions, selecting a marker opens the quest or a chooser for grouped quests. These temporary overlays do not replace native mob radar or modify saved player waypoints.
+JourneyMap displays a large gold **!** for a quest destination. As you zoom out, nearby markers group together. Xaero uses its own map markers. On supported full-screen maps, select a single quest marker to open its journal entry. A shared marker opens a list with each quest’s icon, coordinates and progress. Select a quest from the list to read it. These temporary quest markers leave your saved waypoints intact.
 
 Compatibility is specific to the **installed map version and loader**. The integration status distinguishes available, missing and unsupported adapters. Do not infer one target’s support from another or install an arbitrary map release expecting identical behaviour.
 
