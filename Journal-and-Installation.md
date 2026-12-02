@@ -1,0 +1,87 @@
+## Your first steps
+
+Open the journal, choose a layout, follow objectives and collect your rewards.
+
+### Open your journal
+
+Waybound is a quest and story framework for Minecraft Java Edition. A pack creator supplies the quests; a new world does not automatically receive an example adventure. Use the **Quest Book** received on first spawn, or press `J`. If another mod uses that key, change Waybound’s journal binding in Minecraft’s Controls menu.
+
+On first opening, choose a theme and layout, preview the settings and save. **Minecraft** is the initial theme for new players. These are **personal display preferences**. Switching layouts keeps your quests, rewards and server progress.
+
+You can also open Waybound Settings through **Mod Menu on Fabric** or the **Forge or NeoForge mod list**, including Better Mods Button.
+
+### Follow a quest
+
+1. Choose a chapter and open an available quest.
+2. Read its objectives, requirements and any acceptance dialogue.
+3. Complete the specified actions. Possession checks leave your items and XP intact. Use **Submit resources** when the quest asks for a hand-in.
+4. Open Rewards after completion. Make a selection when the reward asks you to choose, then claim it.
+
+A locked quest can explain its unmet requirements and link to visible prerequisites. Hidden prerequisites stay anonymous until revealed. If the book is empty, ask the pack creator whether a quest pack has been activated.
+
+### Keep your next goal visible
+
+Pin quests to the tracker or enable smart tracking to suggest eligible nearby goals. Hiding the tracker keeps your pins. **Settings → Notifications and tracker** controls the tracker’s position, completion toasts and sound volume.
+
+Continue with [the three journal layouts](Journal-and-Installation#layouts-tracking-and-controls), [objective rules](Objectives-and-Rewards#objectives-and-resource-submissions) or [reward claims](Objectives-and-Rewards#rewards-choices-and-delivery).
+
+## Installation and supported versions
+
+Choose the correct Minecraft build, loader and Java version before installing.
+
+### Choose a matching build
+
+The **Waybound mod** has one JAR per Minecraft version, containing both supported loaders for that version. Install only that matching JAR in each instance. A multiplayer server and its clients need **matching Waybound versions**.
+
+| Minecraft | Java | Supported loaders |
+| --- | --- | --- |
+| 1.20.1 | 17 | Forge, or Fabric with Fabric API |
+| 1.21.1 | 21 | NeoForge, or Fabric with Fabric API |
+| 26.1.2 | 25 | NeoForge, or Fabric with Fabric API |
+
+### Install safely
+
+1. Close Minecraft and stop the server.
+2. **Back up the complete world** before upgrading.
+3. Put the matching JAR in the instance’s `mods` folder. Install **Fabric API** when using Fabric.
+4. Start a disposable world first, then check the journal and required pack integrations.
+
+Recipe browsers, terrain maps and skill/spell providers are optional. They are needed only when your pack uses their features. Their exact supported versions matter; installing a similarly named or newer release does not establish compatibility.
+
+### Create integration
+
+Create quests and Ponder lessons are supported on **Forge 1.20.1, Fabric 1.20.1 and NeoForge 1.21.1**. Install Create or Create Fabric and its matching dependencies on both client and server. Choose the same optional addon content on both sides. [Read the Create guide](Create-Machines-and-Ponder#create-machines-and-ponder-lessons).
+
+### Downloads
+
+Check the selected file’s Minecraft version, loader and dependencies before installing.
+
+[Installation guide](Getting-Started#install-waybound) · [Backups and recovery](Server-Administration#saving-backups-and-troubleshooting)
+
+## Layouts tracking and controls
+
+Default, MMORPG and Simple show the same quests in three different ways.
+
+### Pick the view that suits your pack
+
+| Layout | How it works |
+| --- | --- |
+| **Default** | A draggable quest tree with dependency connections. Drag to pan, scroll to zoom, and use Centre to return to your quests. |
+| **MMORPG** | A chapter/collection view with a quest list and a separate detail area when the window has room. Default and Expanded entry styles control list density. |
+| **Simple** | A single list with icons, status and progress. Select a quest to open details; Back or Escape returns to the list with its scroll position retained. Page Up/Down scrolls the list. |
+
+Change the layout in **Settings → Appearance → Journal layout**. Each layout keeps its own chapter navigation, nesting and scenery preferences. Layouts are independent of colour themes and share the same objectives, rewards and creator forms.
+
+### Scale and accessibility
+
+Waybound’s menu size and HUD size are independent of Minecraft’s GUI Scale. Fresh defaults are menu size 3 and HUD size 2. Short or narrow windows use compact detail pages so controls remain reachable. High contrast and keyboard-control options are under Accessibility and controls.
+
+Tab focuses available controls. In creator mode, Shift+F10 opens actions for a focused quest. These supplement mouse editing; not every creator operation is a keyboard-only workflow.
+
+### Tracker and notifications
+
+**Manual pins stay pinned** when smart tracking is enabled. Smart tracking uses known destinations; it does not find unloaded mobs or invent boss locations. Set a manual tracker corner when a modpack moves its minimap away from the usual positions. Re-enabling completion toasts does not replay completions received while muted.
+
+[Themes and custom appearance](Themes-and-Portable-Packs#themes-icons-and-custom-appearance) · [Destinations and maps](Waypoints-and-the-Browser-Map#quest-destinations-and-terrain-maps)
+
+[Wiki home](Home) · [Report an issue](https://github.com/MutedStatus/Waybound/issues/new/choose)
