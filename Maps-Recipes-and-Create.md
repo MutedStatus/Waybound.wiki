@@ -1,12 +1,14 @@
 ## Show a destination on a map
 
-With a supported **JourneyMap** or **Xaero** installation, open a quest's **Details → Quest map marker**. Choose **Automatic** for a location objective or a matching loaded entity. Choose **Fixed destination** to point to a specific dimension and coordinates, such as a village or arena. Choose **Off** to hide that quest's marker.
+With a supported **JourneyMap** or **Xaero** installation, open a quest's **Details → Quest map marker**. Choose **From objectives** for a location objective or a matching loaded entity. Choose **Fixed destination** to point to a specific dimension and coordinates, such as a village or arena. Choose **No marker** to hide that quest's marker.
 
 Only visible, unlocked, unfinished quests supply destinations. A fixed marker gives directions to the authored location. A marker for an entity depends on that entity being loaded. If nothing appears, check the quest's state and marker setting first.
 
+On JourneyMap, look for the large gold **!**. Nearby quest markers group as you zoom out. Select an individual marker to open the quest, or select a shared marker to see each quest’s icon, coordinates and progress. Choose the quest you want to read. Xaero shows Waybound destinations through its own map markers on supported versions.
+
 ## Look up recipes
 
-On targets with a compatible **JEI** or **EMI** installation, use the journal's recipe and usage actions for supported items. The installed recipe browser supplies its recipes. If an expected action is absent, confirm that the item has a recipe or use in that browser and check Waybound's integration status for your loader.
+Click the **item icon** beside an item objective to see recipes that **produce that item**. The journal can open **EMI**, **JEI** or a supported version of **Roughly Enough Items (REI)**. For JEI, enable **Settings → Appearance → JEI integration** in Waybound first. If nothing opens, check the installed browser’s compatibility with your loader and whether it has a recipe for the item.
 
 ## Teach a Create machine
 
