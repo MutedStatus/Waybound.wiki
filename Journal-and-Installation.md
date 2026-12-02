@@ -21,7 +21,7 @@ A locked quest can explain its unmet requirements and link to visible prerequisi
 
 ### Keep your next goal visible
 
-Pin quests to the tracker or enable smart tracking to suggest eligible nearby goals. Hiding the tracker keeps your pins. **Settings → Notifications and tracker** controls the tracker’s position, completion toasts and sound volume.
+Pin quests to the tracker or enable smart tracking to suggest eligible nearby goals. Hiding the tracker keeps your pins. **Settings → Notifications and tracker** controls the tracker’s size and position, completion toasts and sound volume.
 
 Continue with [the three journal layouts](Journal-and-Installation#layouts-tracking-and-controls), [objective rules](Objectives-and-Rewards#objectives-and-resource-submissions) or [reward claims](Objectives-and-Rewards#rewards-choices-and-delivery).
 
@@ -74,11 +74,19 @@ Change the layout in **Settings → Appearance → Journal layout**. Each layout
 
 ### Scale and accessibility
 
-Waybound’s menu size and HUD size are independent of Minecraft’s GUI Scale. Fresh defaults are menu size 3 and HUD size 2. Short or narrow windows use compact detail pages so controls remain reachable. High contrast and keyboard-control options are under Accessibility and controls.
+Waybound’s menu size and HUD size are independent of Minecraft’s GUI Scale. Fresh defaults are menu size 3 and HUD size 2. Short or narrow windows use compact detail pages so controls remain reachable. For optional shading behind entries, see [Row backgrounds under Appearance](Themes-and-Portable-Packs#choose-a-theme). High contrast and keyboard-control options are under Accessibility and controls.
 
 Tab focuses available controls. In creator mode, Shift+F10 opens actions for a focused quest. These supplement mouse editing; not every creator operation is a keyboard-only workflow.
 
 ### Tracker and notifications
+
+Pin a quest from its details. The pin fills gold when the quest is on your HUD. Your journal layout determines how pinned quests appear.
+
+| Default | MMORPG | Simple |
+| --- | --- | --- |
+| Each pinned quest gets a card with a progress bar. | A Quest Log lists pinned quests with their completion percentages. | A compact checklist shows objective counts. |
+
+Open **Settings → Notifications and tracker → Pinned quest size** to choose **1–4**. The default is **2**. This changes the HUD independently of the journal menus. Use **Tracker position** on the same screen to choose a corner.
 
 **Manual pins stay pinned** when smart tracking is enabled. Smart tracking uses known destinations; it does not find unloaded mobs or invent boss locations. Set a manual tracker corner when a modpack moves its minimap away from the usual positions. Re-enabling completion toasts does not replay completions received while muted.
 
