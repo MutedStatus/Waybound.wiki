@@ -45,7 +45,7 @@ Item rewards preserve their configured native item data. **XP points and XP leve
 
 ### Choice and random rewards
 
-A reward table may offer one player-selected entry, weighted random rolls, or random rolls with an empty outcome. A claim containing several choice tables needs one choice from each. The **first valid claim locks its selections and random results** before delivery, even when the inventory is full. Make room and retry to receive that same outcome; reconnecting or restarting does not reroll it.
+A reward table can give every entry, let the player pick one, or draw weighted prizes with an optional chance of an empty result. A claim containing several choice tables needs one choice from each. The **first valid claim locks its selections and random results** before delivery, even when the inventory is full. Make room and retry to receive that same outcome; reconnecting or restarting does not reroll it.
 
 ### Who receives shared rewards?
 
@@ -61,7 +61,7 @@ Waybound records delivery intent and receipts. If a failure leaves an external e
 
 ## Authoring reward tables
 
-Configure weighted rolls, player choices and empty outcomes with persistent results.
+Give a bundle of rewards, let a player choose, or draw weighted prizes. The first valid claim saves the result.
 
 ### Create a table
 
@@ -72,6 +72,7 @@ Choose **Rewards + → Loot table**. Add item, XP-point or XP-level entries, con
 | Weighted random | Draws the configured number of times with replacement. Positive weights set relative chances. |
 | Player chooses one | The earning player chooses exactly one entry. Weights, roll count and empty weight are ignored. |
 | Random with empty chance | Weighted draws include a separately weighted outcome that awards nothing. |
+| Every entry | Gives each entry once. For example, put bread and torches in one table to give both as a supply kit. |
 
 ### Understand the displayed chances
 
@@ -81,7 +82,9 @@ In random modes, zero-weight entries are **guaranteed once** when total eligible
 
 ### Limits and delivery
 
-Tables support 1–64 entries and 1–64 rolls, with the entire quest claim limited to 64 possible results, 48 KiB of definition/resolved data and 4 KiB of choice IDs. Guaranteed entries count toward the result limit. Nested tables and addon reward leaves are not accepted.
+A table accepts **1–256 entries**. Random modes draw **1–64 times**. A claim can resolve to at most **256 rewards**, including guaranteed entries and rewards drawn from nested tables. Definitions and resolved reward data each have a **48 KiB** budget, with **4 KiB** for choice IDs.
+
+Tables can contain other tables up to **eight nested levels**. Use **Player chooses one** at the top level. For example, let a player choose a farming kit or a mining kit, then use **Every entry** inside each kit to give all its contents. Table entries must use reward types Waybound supports there.
 
 This is Waybound’s reward-table format, not an arbitrary Minecraft datapack loot-context evaluator. Results are frozen before delivery; a full inventory **does not create a free reroll**. See [claiming and recovery](Objectives-and-Rewards#rewards-choices-and-delivery).
 
