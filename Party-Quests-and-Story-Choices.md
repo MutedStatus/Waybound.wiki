@@ -12,7 +12,7 @@ Choose who owns progress and learn how membership and reward eligibility behave.
 
 ### Create a party
 
-1. Open **Settings → Party** and create a named party.
+1. Open the **Quest Book**, select **Party** in the journal header and create a named party.
 2. Invite an online player. They can accept or decline from their Party screen.
 3. The leader can remove members or transfer leadership. Transfer leadership before leaving a party that still has other members.
 
@@ -39,7 +39,7 @@ Offer quests through boards and villagers, then branch stories with recorded cho
 3. Mark at least one choice as accepting the quest. A decline choice closes the conversation without acceptance.
 4. Apply the draft, validate and activate it, then include the quest in a Quest Board’s offer pool.
 
-The board or its questing villager presents the conversation before acceptance. An unemployed adult villager can claim an accessible Quest Board through normal workstation behaviour. The server validates the current nearby board/villager session and the offered quest; stale interactions cannot accept a quest for a newly joined party.
+The Quest Board shows each offer’s emblem and a preview of its dialogue or next objective. At a Questing Villager, select a quest anywhere along its row to read the offer. Both present the conversation before acceptance. An unemployed adult villager can claim an accessible Quest Board through normal workstation behaviour. The server validates the current nearby board/villager session and the offered quest; stale interactions cannot accept a quest for a newly joined party.
 
 ### One choice for the progress owner
 
