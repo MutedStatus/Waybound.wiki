@@ -1,19 +1,34 @@
-Waybound lets you build and play quest books inside Minecraft. A book can guide one player through a story, give a party a shared job, or set a goal for the whole server.
+Waybound lets you play and build quest books inside Minecraft. A book can guide one player through a story, give a party a shared job, or set a goal for the whole server.
 
-## Playing a pack
+## Start here
 
-| Guide | What you can do |
+| I want to… | Guide |
 | --- | --- |
-| [Getting Started](Getting-Started) | Install the right file, open the blue Quest Book, choose a journal layout and track your first quest. |
-| [Playing Together](Playing-Together) | Understand who progresses a quest and who can claim its rewards. |
+| Install Waybound, open the blue Quest Book or track my first quest | [Getting Started](Getting-Started) |
+| Share progress with friends and understand who gets rewards | [Playing Together](Playing-Together) |
+| Create a two-quest chapter, test its branches and activate it | [Creating a Quest Book](Creating-a-Quest-Book) |
+| Bring across an FTB book and its players’ existing progress | [Importing FTB Quests](Importing-FTB-Quests) |
+| Add a waypoint, look up a recipe or teach a Create machine | [Maps, Recipes and Create](Maps-Recipes-and-Create) |
 
-## Building a quest book
+## Player and creator reference
 
-| Guide | What you can do |
+| Topic | What you’ll find |
 | --- | --- |
-| [Creating a Quest Book](Creating-a-Quest-Book) | Build a short questline, preview it partway through and activate it for players. |
-| [Importing FTB Quests](Importing-FTB-Quests) | Bring across a book and existing player progress, then review anything that needs attention. |
-| [Maps, Recipes and Create](Maps-Recipes-and-Create) | Add waypoints, look up recipes and give machinery a place in your questline. |
+| [Journal and Installation](Journal-and-Installation) | Minecraft versions, loaders, journal layouts, key bindings and the HUD tracker. |
+| [Objectives and Rewards](Objectives-and-Rewards) | Inventory checks, submissions, prize choices, reward delivery and custom reward tables. |
+| [Party Quests and Story Choices](Party-Quests-and-Story-Choices) | Personal and shared progress, quest boards, dialogue branches, deadlines and repeatable jobs. |
+| [Quest Design](Quest-Design) | Creator workflow, chapters, groups, dependencies, steps, discovery and mid-quest previews. |
+| [Import Formats and Review](Import-Formats-and-Review) | Supported source formats, missing content, repair policies and the import review. |
+| [Themes and Portable Packs](Themes-and-Portable-Packs) | Resource packs, journal appearance, icons, artwork and sharing a finished quest book. |
+
+## Integrations and server administration
+
+| Topic | What you’ll find |
+| --- | --- |
+| [Waypoints and the Browser Map](Waypoints-and-the-Browser-Map) | Authored destinations, terrain-map overlays and private browser views. |
+| [Create Machines and Ponder](Create-Machines-and-Ponder) | Machine patterns, RPM checks, contraptions, 3D canvas models and interactive Ponder lessons. |
+| [Skills and Addon Providers](Skills-and-Addon-Providers) | Compatible skill and spell integrations, custom signals and addon responsibilities. |
+| [Server Administration](Server-Administration) | Migrating a stopped world, operator commands, permissions, backups and troubleshooting. |
 
 ## Found a problem?
 
