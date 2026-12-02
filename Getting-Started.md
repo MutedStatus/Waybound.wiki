@@ -14,10 +14,14 @@ Use the blue **Quest Book** or press **J**. If another mod already uses J, open 
 
 In **Settings → Appearance**, choose the layout you prefer. **Default** is a connected quest tree you can pan and zoom. **MMORPG** puts the quest list beside the details. **Simple** gives you a compact list. Switching layouts keeps your progress and pins. The default **Minecraft** theme uses the GUI textures supplied by your active resource packs.
 
+## Pin a quest on screen
+
+Use the **pin** on a quest to add it to your HUD. The Default layout shows a card with a progress bar, MMORPG shows a Quest Log with percentages, and Simple shows a checklist with objective counts. Under **Settings → Notifications and tracker**, choose **Pinned quest size** (1–4, default **2**) or move the tracker to another corner. [Compare the three tracker designs](Journal-and-Installation#tracker-and-notifications).
+
 ## Follow a quest
 
 1. Open an available quest and read its objectives. If a visible quest is locked, follow its prerequisite to see what comes first.
-2. Pin the quest to keep its objectives on the HUD. The journal's filters help you find tracked, completed and claimable quests later.
+2. Use the journal's filters to find tracked, completed and claimable quests.
 3. Complete each requirement as written. Holding an item and submitting it are different actions. A submission takes the items you hand in.
 4. Open the reward panel when the quest is complete. Some rewards arrive automatically, some let you choose a prize, and others wait for a claim. If your inventory fills up, make room and return for the remaining items.
 
