@@ -10,7 +10,7 @@ The author sets **Progress sharing** on each quest. Joining a party can change t
 
 ## Start a party
 
-Open **Quest Book → Settings → Party**, create a named party and invite an online player. The invited player accepts in their Party screen. The leader can manage membership and transfer leadership. If you leave, the shared record belongs to the party. What you see next depends on your new party or solo record.
+Open **Quest Book → Party**, create a named party and invite an online player. The invited player accepts in their Party screen. The leader can manage membership and transfer leadership. If you leave, the shared record belongs to the party. What you see next depends on your new party or solo record.
 
 ## Who makes a story choice?
 
