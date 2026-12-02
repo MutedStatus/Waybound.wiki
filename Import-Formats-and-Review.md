@@ -6,7 +6,7 @@ Preview a quest book, review missing content and activate a draft with its origi
 
 1. Back up the world and export the current draft.
 2. Copy the source definitions into a named folder under the server’s `config/waybound/imports/`. In singleplayer, use the game instance. Include the source language files, reward tables and relevant scripts.
-3. Open **Pack creator → Import quests → Convert server import folder**. Select the source format and folder.
+3. In the Quest Book, open **Settings → More options → Pack creator → Import quests → Convert server import folder**. Select the source format and folder.
 4. Select all chapters or a smaller batch, then inspect the preview and diagnostics.
 5. Apply the reviewed conversion to the draft, Validate, then review Activate.
 
@@ -18,6 +18,7 @@ The FTB importer checks the current world’s installed items, tags, entities, b
 
 - **Missing rewards** are omitted while working rewards remain. Weighted tables preserve the missing prize’s chance as an empty outcome.
 - **Missing objective targets** are removed during reviewed import, and the affected quest pays no rewards. Working objectives and valid item alternatives remain. If none survive, the quest receives a manual check so players can continue.
+- **Scripted rewards.** If a complete scan finds no matching or potentially matching server handler, Waybound omits just that payout. An incomplete scan or a matching script that fails to register still needs review. [Bring across an FTB book](Importing-FTB-Quests#read-the-review-report).
 - **Unsupported mechanics, commands or providers** keep an actionable diagnostic. A structurally valid book can activate with those individual quests unavailable. Their prerequisites remain in effect.
 
 Invalid structure, cycles, permissions, identity conflicts and size limits still block activation. Cosmetic warnings can use a fallback icon while preserving gameplay. Read each preview before applying it.
