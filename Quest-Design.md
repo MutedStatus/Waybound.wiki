@@ -25,7 +25,7 @@ The editor’s Inventory tray provides copy sources. Drag a stack onto objective
 
 ### Preview and recover
 
-Preview as a player offers fresh-player and all-completed views without changing real progress or claiming rewards. Exit preview before continuing live actions. Undo/Redo is session history, not a permanent backup; save deliberately and export a separate copy. Recovery prompts let you restore locally recovered work or keep the server draft without silently overwriting newer server edits.
+In **Preview as a player**, choose the fresh-player or all-completed view, or use **Custom progress → Start at a quest** to test the middle of a questline. Mark an objective complete in preview to check which branch unlocks, then use **Undo last preview step** to try the other route. The preview keeps test progress and rewards separate from the live world. Exit preview to resume editing. Undo/Redo is session history, not a permanent backup; save deliberately and export a separate copy. Recovery prompts let you restore locally recovered work or keep the server draft without silently overwriting newer server edits.
 
 [Organize your pack](Quest-Design#chapters-groups-and-pack-structure) · [Import existing definitions](Import-Formats-and-Review#import-workflow-and-review)
 
