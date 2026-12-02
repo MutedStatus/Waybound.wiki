@@ -10,6 +10,8 @@ Open Settings from the journal, Fabric’s **Mod Menu**, or the **Forge or NeoFo
 
 **Settings → Appearance** separates theme, layout, menu/HUD sizes, icon size, navigation and scenery. Default starts with scenery off, MMORPG with scenery on, and Simple with scenery off. Saved preferences are local to the device and do not change server quest data.
 
+Under **Settings → Appearance → Row backgrounds**, **Off** (the default) shows the journal panel behind objectives, rewards and chapter captions. Choose **Theme** for the journal palette, **Dark** or **White** for a light tint, or **On hover** to highlight the row under the pointer. The setting carries across all three layouts.
+
 ### Custom colours and decoration
 
 Edit any preset’s ten colours with live swatches. **Apply** saves the draft, **Cancel** discards it and Reset restores that preset’s current palette in the editor. Bevel preferences are stored per theme. Custom is an independent neutral preset with more control over frames, borders, motifs, background patterns and progress bars.
@@ -50,7 +52,7 @@ The exporter does not extract assets from installed mod JARs, fetch images from 
 
 ### Capacity and failures
 
-Artwork export allows up to 1,024 files, 8 MiB per PNG and 32 MiB total artwork. Images are bounded to 8,192 pixels per side and 16 megapixels. Import accepts up to 40 MiB compressed, 36 MiB unpacked and a 4 MiB quest definition. Path traversal and symbolic links are rejected.
+Artwork export allows up to 1,024 files, 8 MiB per PNG and 32 MiB total artwork. Images are bounded to 8,192 pixels per side and 16 megapixels. A portable ZIP can be up to **50 MiB** on disk and **49 MiB** unpacked. Its quest definition, `pack.json`, can be up to **16 MiB**. The artwork limits still apply within that total. Path traversal and symbolic links are rejected.
 
 A failed Read ZIP clears the stale preview/action. Correct the path and read again in the same window; the existing draft stays intact until an accepted import.
 
