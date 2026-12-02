@@ -1,0 +1,57 @@
+## Themes icons and custom appearance
+
+Keep layouts independent of palettes and customize presentation through settings or resource packs.
+
+### Choose a theme
+
+**Minecraft** is the initial theme for new players. The original charcoal palette with white accents, green progress and gold rewards is named **Waybound**, with resource identity `waybound:gold`. Existing saved theme selections are preserved. Default is the name of the tree layout. Built-in in-game themes use Minecraft’s default font.
+
+Open Settings from the journal, Fabric’s **Mod Menu**, or the **Forge or NeoForge mod list**, including Better Mods Button. Appearance previews also work from the main menu.
+
+**Settings → Appearance** separates theme, layout, menu/HUD sizes, icon size, navigation and scenery. Default starts with scenery off, MMORPG with scenery on, and Simple with scenery off. Saved preferences are local to the device and do not change server quest data.
+
+### Custom colours and decoration
+
+Edit any preset’s ten colours with live swatches. **Apply** saves the draft, **Cancel** discards it and Reset restores that preset’s current palette in the editor. Bevel preferences are stored per theme. Custom is an independent neutral preset with more control over frames, borders, motifs, background patterns and progress bars.
+
+Minecraft and Bedrock use their own widget families. Native Minecraft textures keep their own visual colours where applicable. High contrast suppresses decorative trim while retaining the controls.
+
+### Resource-pack themes
+
+Add `assets/<namespace>/waybound/themes/<name>.json` to a resource pack. Schema 1 supports named palette colours, Minecraft font IDs and approved widget/decoration choices. Enable the pack and reload resources. The highest-priority resource pack wins for the same resource ID; invalid definitions are ignored with the bundled fallback retained.
+
+### Quest presentation
+
+**Icon and shape** settings choose a display resource, frame size and icon scale. Living and non-living entities use detached previews and bounded cosmetic controls. Default canvas frames and list-row frames have separate sizing. Hidden dependency-line settings retain all quest requirements.
+
+The Default canvas supports chapter images, hover text, clickable annotations and item models. FTB visual presets retain supported node shapes and sizes, including the double-size goal hexagon. With Create installed, a placed item model can open a Ponder lesson or show a multi-block machine layout. [Create models and lessons](Create-Machines-and-Ponder#create-machines-and-ponder-lessons).
+
+Use valid loaded resources and verify the result at different interface scales. [Share artwork safely](Themes-and-Portable-Packs#portable-packs-and-artwork).
+
+## Portable packs and artwork
+
+Share quest definitions and permitted local artwork through Waybound ZIP exports.
+
+### Export a shareable pack
+
+Use **Pack creator → Export quests and artwork** and choose ZIP export. Supply a local resource-pack folder containing the artwork you intend to distribute. The ZIP contains definitions, an asset manifest and a resource-pack folder with referenced eligible local PNGs. Review the missing/external resource list before sharing.
+
+The exporter does not extract assets from installed mod JARs, fetch images from websites or decide whether you hold redistribution rights. Supply artwork you own or may redistribute, keeping its notices. Resources still supplied by a separate mod remain external references.
+
+### Import a Waybound ZIP
+
+1. Open Pack creator → Import quests → Portable ZIP on this device.
+2. Drop the ZIP on the window or enter its path, then choose **Read ZIP**.
+3. Review the contents and choose **Use this pack as draft**. On a small window, use the next-page arrow if necessary.
+4. Enable the newly installed `waybound-artwork-…` pack in Minecraft’s Resource Packs menu.
+5. Validate, save and review activation on the server.
+
+**Every client needs the artwork resource pack**. A server can distribute it through its usual resource-pack setup. Imported artwork uses a new filename instead of overwriting another pack. Definitions replace the reviewed draft; **player progress is not imported**.
+
+### Capacity and failures
+
+Artwork export allows up to 1,024 files, 8 MiB per PNG and 32 MiB total artwork. Images are bounded to 8,192 pixels per side and 16 megapixels. Import accepts up to 40 MiB compressed, 36 MiB unpacked and a 4 MiB quest definition. Path traversal and symbolic links are rejected.
+
+A failed Read ZIP clears the stale preview/action. Correct the path and read again in the same window; the existing draft stays intact until an accepted import.
+
+[Wiki home](Home) · [Report an issue](https://github.com/MutedStatus/Waybound/issues/new/choose)
