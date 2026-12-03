@@ -1,6 +1,6 @@
 ## Who owns the progress?
 
-The author sets **Progress sharing** on each quest. Joining a party can change the progress you see for Party quests. Your personal quests keep their own progress.
+The author sets **Progress sharing** on each quest. Joining a party can change the progress you see for Party quests. Your personal quests keep their own progress. When you rejoin the same world, unfinished objectives, completed quests and reward claims resume from the world save. A new world has its own progress, even when the modpack supplies the same book.
 
 | Mode | Example | Who progresses it? |
 | --- | --- | --- |
