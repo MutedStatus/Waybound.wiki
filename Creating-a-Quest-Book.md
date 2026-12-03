@@ -1,8 +1,10 @@
 ## Make a two-quest chapter
 
-Use a test world with cheats enabled, or join a server where you have operator permission level 2. Open the Quest Book and turn on the **pencil**. All three layouts edit the same book.
+In Waybound 1.0, open the blue Quest Book or press **J**, then choose **Settings → Enable quest editing**. Use a test world with cheats enabled or a server where you have operator permission level 2. Everyone starts in player mode when they join. Only operators see the editing switch.
 
-1. Right-click in the chapter area to create a chapter called **First Camp**. On the Default canvas, right-click an empty spot and create a quest called **Gather Timber**.
+The first time you enable editing, an illustrated guide walks you through making a quest. Reopen it from **Settings → Pack creator → First quest guide**. Default, MMORPG and Simple all edit the same book.
+
+1. In **Story**, use **+** beside Chapters to create **First Camp**. For a quests-only book, create a quest type under **Quests** instead. On the Default canvas, right-click an empty spot and create a quest called **Gather Timber**.
 2. Open the quest and use **+** beside **Objectives**. Choose an item objective, select oak logs and set the amount to four. Use an inventory check if you want players to keep the logs. Use a submission if you want them to hand the logs in.
 3. Add a reward if you want one. For this example, choose an item reward and give the player a torch. Apply the changes in the editor.
 4. Create **Build a Workbench** with an objective of its own. Right-click this second quest, choose **Add dependency**, then click **Gather Timber**. Players now have a reason to follow the line between the two quests.
@@ -19,8 +21,15 @@ In **Preview as a player**, choose **Custom progress → Start at a quest** and 
 
 ## Put the book into play
 
-In the Quest Book, open **Settings → More options → Pack creator**. **Save draft** preserves your work. **Validate** checks definitions and references. **Activate** shows which quests will change and publishes the accepted draft to players. Back up a stopped world before changing a live book. Keep existing quest, objective and reward IDs when updating content that players have already started.
+Open **Settings → Pack creator** while editing. **Import quests** and **Export quests and artwork** are the first two actions. **Save draft** keeps your work for the next editing session. **Validate** checks the definitions and references. **Activate** lets you review the changes before players see them. Keep quest, objective and reward IDs stable when updating a book that players have started, and back up the stopped world first.
 
-**Export** creates a portable copy of the definitions. To move player progress as well, use a full world backup or the applicable [FTB migration workflow](Importing-FTB-Quests).
+For a quests-only book, open **Journal sections**, turn **Story Journal** off, leave **Quest Journal** on and choose **Apply**. Activate the draft to share the change across all three layouts. Existing story chapters and their progress are preserved. Choose **Settings → Disable quest editing** when you want to play again.
+
+## Give new worlds this book
+
+- **This world and new worlds** publishes the book to the current world and writes `config/waybound/quests/pack.json` in the server or singleplayer instance. Ship that file with your modpack. If the book uses custom artwork, include its resource pack too.
+- **This world only** publishes to the current save and keeps the existing default for future worlds.
+
+These choices work with both authored and imported books. A new world starts with the supplied quests and fresh progress. Returning players resume from their world save, including unfinished objectives and claimed rewards. To move an existing world's progress, use a full world backup or the applicable [FTB migration workflow](Importing-FTB-Quests).
 
 [Maps, Recipes and Create](Maps-Recipes-and-Create) · [Wiki home](Home)
