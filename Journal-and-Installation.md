@@ -4,7 +4,7 @@ Open the journal, choose a layout, follow objectives and collect your rewards.
 
 ### Open your journal
 
-Waybound is a quest and story framework for Minecraft Java Edition. A pack creator supplies the quests; a new world does not automatically receive an example adventure. Use the **Quest Book** received on first spawn, or press `J`. If another mod uses that key, change Waybound’s journal binding in Minecraft’s Controls menu.
+Waybound is a quest and story framework for Minecraft Java Edition. A new world opens with its modpack’s quest book if the author supplies one. Otherwise the journal starts empty. Use the **Quest Book** received on first spawn, or press `J`. If another mod uses that key, change Waybound’s journal binding in Minecraft’s Controls menu.
 
 On first opening, choose a theme and layout, preview the settings and save. **Minecraft** is the initial theme for new players. These are **personal display preferences**. Switching layouts keeps your quests, rewards and server progress.
 
@@ -17,7 +17,7 @@ You can also open Waybound Settings through **Mod Menu on Fabric** or the **Forg
 3. Complete the specified actions. Possession checks leave your items and XP intact. Use **Submit resources** when the quest asks for a hand-in.
 4. Open Rewards after completion. Make a selection when the reward asks you to choose, then claim it.
 
-A locked quest can explain its unmet requirements and link to visible prerequisites. Hidden prerequisites stay anonymous until revealed. If the book is empty, ask the pack creator whether a quest pack has been activated.
+A locked quest can explain its unmet requirements and link to visible prerequisites. Hidden prerequisites stay anonymous until revealed. When you rejoin the same world, completed quests, unfinished objective counts and reward claims carry over. If the book is empty, ask the author which book the world should use. [Set up a book for new worlds](Creating-a-Quest-Book#give-new-worlds-this-book).
 
 ### Keep your next goal visible
 
