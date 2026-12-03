@@ -36,7 +36,7 @@ Share quest definitions and permitted local artwork through Waybound ZIP exports
 
 ### Export a shareable pack
 
-Use **Pack creator → Export quests and artwork** and choose ZIP export. Supply a local resource-pack folder containing the artwork you intend to distribute. The ZIP contains definitions, an asset manifest and a resource-pack folder with referenced eligible local PNGs. Review the missing/external resource list before sharing.
+As an operator, open **Settings → Enable quest editing**, then **Pack creator → Export quests and artwork** and choose ZIP export. Supply a local resource-pack folder containing the artwork you intend to distribute. The ZIP contains definitions, an asset manifest and a resource-pack folder with referenced eligible local PNGs. Review the missing/external resource list before sharing.
 
 The exporter does not extract assets from installed mod JARs, fetch images from websites or decide whether you hold redistribution rights. Supply artwork you own or may redistribute, keeping its notices. Resources still supplied by a separate mod remain external references.
 
@@ -46,7 +46,9 @@ The exporter does not extract assets from installed mod JARs, fetch images from 
 2. Drop the ZIP on the window or enter its path, then choose **Read ZIP**.
 3. Review the contents and choose **Use this pack as draft**. On a small window, use the next-page arrow if necessary.
 4. Enable the newly installed `waybound-artwork-…` pack in Minecraft’s Resource Packs menu.
-5. Validate, save and review activation on the server.
+5. **Save draft**, **Validate**, then review **Activate** on the server. Choose **This world only** for the current save, or **This world and new worlds** to also write `config/waybound/quests/pack.json`.
+
+When distributing a modpack, include the published `config/waybound/quests/pack.json` and the artwork resource pack. This gives new worlds the quest book automatically with fresh progress. A portable ZIP is useful when another creator will import the book in-game.
 
 **Every client needs the artwork resource pack**. A server can distribute it through its usual resource-pack setup. Imported artwork uses a new filename instead of overwriting another pack. Definitions replace the reviewed draft; **player progress is not imported**.
 
