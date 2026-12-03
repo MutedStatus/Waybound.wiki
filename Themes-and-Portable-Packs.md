@@ -12,6 +12,17 @@ Open Settings from the journal, Fabric’s **Mod Menu**, or the **Forge or NeoFo
 
 Under **Settings → Appearance → Row backgrounds**, **Off** (the default) shows the journal panel behind objectives, rewards and chapter captions. Choose **Theme** for the journal palette, **Dark** or **White** for a light tint, or **On hover** to highlight the row under the pointer. The setting carries across all three layouts.
 
+### Quest frames and the canvas
+
+In the **Minecraft** theme, hearts, gears and other built-in shapes keep their outlines and use your pack’s button texture for the face and edges. The quest tree and the creator’s arrange screen use the colour inside an inventory slot behind the grid.
+
+You can change the quest frames and the canvas border independently in **Settings → Appearance**.
+
+- **Quest frames** chooses the style around quest icons. **Follow theme** uses your journal theme. **Minecraft** uses the active pack’s buttons even with another journal theme selected. **Waybound** gives built-in shapes flat frames. Quests with their own artwork still use it when the texture is available.
+- **Bevel edges** controls the border around the canvas in the Minecraft theme. Turn it on to match the border around your character portrait, or off for a simple outline. BMC4’s GUI pack gives the canvas its gold corners. Switching packs changes the trim. High contrast and custom border colours take priority.
+
+Pack authors can provide a replacement frame at `assets/waybound/textures/gui/sprites/quest_frames/<shape>_<state>.png`. Use `obtained` for a completed quest and `unobtained` for an unfinished one.
+
 ### Custom colours and decoration
 
 Edit any preset’s ten colours with live swatches. **Apply** saves the draft, **Cancel** discards it and Reset restores that preset’s current palette in the editor. Bevel preferences are stored per theme. Custom is an independent neutral preset with more control over frames, borders, motifs, background patterns and progress bars.
