@@ -89,12 +89,19 @@ Supported FTB progress in the same world transfers automatically on activation o
 
 Protect the full world and diagnose missing quests, claims, resources and connections.
 
+### Supply the starting book for a modpack
+
+In the updated Waybound 1.0, an operator can open **J → Settings → Enable quest editing**, then **Pack creator** to build or import a book. Choose **Save draft** to continue editing later. To distribute the finished book, choose **Validate → Activate → This world and new worlds**. Include `config/waybound/quests/pack.json` in the modpack, along with any custom artwork resource pack. On a dedicated server, this path is relative to the server instance.
+
+New worlds use the configured book and start with fresh progress. An existing Waybound world loads its own active book, objectives, party data and reward claims. To update just that save, activate its draft with **This world only**.
+
 ### Save the right thing
 
 | Data | Location / purpose |
 | --- | --- |
 | Saved creator draft | `<world>/waybound/creator/draft.json` |
 | Definition export | `<world>/waybound/creator/exports/pack.json` |
+| Default quest book for new worlds | `config/waybound/quests/pack.json` in the server or singleplayer instance |
 | Active data, 1.20.1 / 1.21.1 | `<world>/data/waybound.dat` |
 | Active data, 26.1.2 | `<world>/dimensions/minecraft/overworld/data/waybound/progress.dat` |
 | Appearance preferences | `config/waybound-client.json` on each client |
@@ -105,7 +112,7 @@ A definition export is **not a progress backup**. **Save and stop the world**, t
 
 **The journal is empty**
 
-Fresh worlds have no example pack. Check whether definitions were activated, whether the selected chapter/filter has quests and whether visibility rules hide them.
+In a new world, check that the instance contains `config/waybound/quests/pack.json`. Waybound creates the `quests/` and `imports/` folders at startup. Publishing with **This world and new worlds** creates the book file. In an existing world, check its active book, the selected chapter or filter and any visibility rules.
 
 **A converted pack will not activate**
 
