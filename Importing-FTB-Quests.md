@@ -8,6 +8,10 @@ Quest **definitions** describe chapters, objectives and payouts. World **progres
 4. Preview the conversion. Check chapter visibility, prerequisites, objectives, reward groups and artwork. Accept the preview to create a draft. Use **Save draft** to resume later. When the book is ready, **Validate** it and choose **Activate**.
 5. Choose **This world and new worlds** to publish the imported book and write `config/waybound/quests/pack.json`. Include that file and any custom artwork resource pack in your modpack. Each new world starts fresh. Choose **This world only** to update just the save you are playing.
 
+## How imported quest shapes look
+
+If you already imported a book, reopen it after updating Waybound. Standard FTB shapes keep their outlines and use your selected quest frame style. With the Minecraft theme, a rounded square follows your resource pack’s buttons. You can keep FTB Quests installed and use the existing import. A quest with custom frame artwork still shows it when its texture is available. [Quest frame settings](Themes-and-Portable-Packs#quest-frames-and-the-canvas)
+
 ## Bring across player and team progress
 
 For migration in the same world, leave its original FTB progress folders in place. Waybound checks the active book on activation and server startup. If FTB Quests still owns the saves, stop normally so it can finish writing. Remove FTB Quests and its quest add-ons from the test instance, keep their saved data, and reopen the world. Offline players can be matched too.
