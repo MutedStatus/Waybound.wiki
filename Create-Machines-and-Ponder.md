@@ -1,6 +1,6 @@
 ## Create machines and Ponder lessons
 
-Teach machinery with native lessons, place models on the quest canvas and verify builds on the server.
+A player can open a **Ponder** lesson from a quest, build the machine and then demonstrate that it runs. For a mechanical press over a basin, use the [worked example](Create-Machines-and-Ponder#example-press-and-basin).
 
 ### Install a supported combination
 
@@ -15,7 +15,7 @@ Use Ponder’s **Back** control to return to the quest. On older Create Fabric, 
 ### Place an item or machine preview
 
 1. In the Default tree editor, right-click the canvas and choose **Add item model**.
-2. Choose an item or block, drag it into position, set its display dimensions and save the draft.
+2. Choose an item or block, drag it into position and set its display dimensions. Press **Done** to publish safe edits in the current world or save privately when **Work in a draft** is enabled.
 3. Use **Preview Ponder scene** for an item with a lesson. Players can open the lesson from the placed model too.
 
 To show an assembly, create a machine objective first. In the decoration, choose **Machine layout → Copy from an objective**. The anchor and parts move and resize together. This saves an independent snapshot, so copy it again after changing the objective’s design. Decoration visibility settings let you reveal it later.
