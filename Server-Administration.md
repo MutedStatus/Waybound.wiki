@@ -1,6 +1,6 @@
 ## Migrating existing FTB progress
 
-Carry supported FTB progress into the same world or review a transfer from a stopped copy.
+If you are taking over the **same world**, use the automatic handover below. For a **different world**, start with the [manual transfer procedure](Server-Administration#manual-transfer-from-a-copied-world). To give a new world quests and fresh player records, [supply a starting book](Server-Administration#supply-the-starting-book-for-a-modpack).
 
 ### Automatic handover in the same world
 
@@ -27,12 +27,12 @@ The operator workflow below handles a different stopped source world or a blocke
 
 ```text
 config/waybound/progress-imports/my_pack/
-  quests/data.snbt
-  quests/chapters/*.snbt
-  quests/reward_tables/*.snbt
-  ftbquests/*.snbt
-  ftbteams/player/*.snbt
-  ftbteams/party/*.snbt
+ quests/data.snbt
+ quests/chapters/*.snbt
+ quests/reward_tables/*.snbt
+ ftbquests/*.snbt
+ ftbteams/player/*.snbt
+ ftbteams/party/*.snbt
 ```
 
 Keep the original filenames, including their JSON5 equivalents where used. Include reward tables and party folders when present. For fluid tasks, record the original loader in `quests/waybound-source.snbt`, using `{loader:"fabric"}`, `{loader:"forge"}` or `{loader:"neoforge"}`, matching the definition import.
@@ -53,7 +53,7 @@ Migrated saves use schema 5 and cannot be safely opened by older builds. **Resto
 
 ## Server commands and permissions
 
-Validate packs, manage web sessions and review uncertain rewards or submissions.
+To complete or reset a quest, use the commands below with an online player and the quest ID. The reset command shows which personal, party or community record it would affect and asks for confirmation. A reset keeps existing pins and reward records. Completing the reset quest again does not issue a second copy of a reward already paid for that attempt.
 
 ### Player and operator commands
 
@@ -87,9 +87,9 @@ These recovery commands require **operator level 2**. **Inspect player inventory
 
 Supported FTB progress in the same world transfers automatically on activation or startup, with reports in Creator. For a separate stopped copy, `/waybound progress-import preview <folder>` and its token-bearing apply command require operator level 4. Follow the [complete migration workflow](Server-Administration#migrating-existing-ftb-progress).
 
-## Saving backups and troubleshooting
+## Saving, backups and troubleshooting
 
-Protect the full world and diagnose missing quests, claims, resources and connections.
+To preserve ongoing play, back up the complete stopped world. To distribute just the quest book to new worlds, ship its published definition and any artwork resource pack.
 
 ### Supply the starting book for a modpack
 
