@@ -1,6 +1,6 @@
 ## Import workflow and review
 
-Preview a quest book, review missing content and publish a draft with its original identities.
+Choose **Convert server import folder** for another mod’s quest definitions. If you already have a Waybound ZIP, use [Portable ZIP on this device](Themes-and-Portable-Packs#import-a-waybound-zip). To bring over existing FTB players too, keep their [world and team saves](Importing-FTB-Quests#bring-across-player-and-team-progress).
 
 ### Convert another quest format
 
@@ -25,9 +25,9 @@ Invalid structure, cycles, permissions, identity conflicts and size limits still
 
 ### Reimport after a pack update
 
-Preview the same source chapters again when missing content returns or the book changes. Creator can restore matching original objectives and rewards, add artwork and translations, and update source chapter visibility. Edits to objectives, payouts or artwork protect that content from replacement.
+Preview the same source chapters again when missing content returns or the book changes. The importer can restore matching original objectives and rewards, add artwork and translations, and update chapter visibility from the source. Edits to objectives, payouts or artwork protect that content from replacement.
 
-Use **Follow FTB visibility on reimport** to follow later chapter visibility changes. A manually edited **Show in player journal** setting takes precedence. Replace missing resources offers a preview of deliberate ID and namespace substitutions.
+Use **Follow FTB visibility on reimport** to follow later chapter visibility changes. A manually edited **Show in player journal** setting takes precedence. **Replace missing resources** offers a preview of deliberate ID and namespace substitutions.
 
 ### Limits
 
