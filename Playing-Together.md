@@ -1,23 +1,27 @@
-## Who owns the progress?
-
-The author sets **Progress sharing** on each quest. Joining a party can change the progress you see for Party quests. Your personal quests keep their own progress. When you rejoin the same world, unfinished objectives, completed quests and reward claims resume from the world save. A new world has its own progress, even when the modpack supplies the same book.
-
-| Mode | Example | Who progresses it? |
-| --- | --- | --- |
-| **Player** | Discover a ruin for your own storyline. | Each player has a separate record and makes their own choices. |
-| **Party** | Build a workshop with friends. | Members work on the same party record. A player without a party can work on their own solo Party record. |
-| **Community** | Stock a town storehouse. | Players across the server contribute to one goal. The quest can track contributions and reward eligible contributors. |
-
 ## Start a party
 
-Open **Quest Book → Party**, create a named party and invite an online player. The invited player receives a chat message with the inviter and party name. Their Party tab shows the pending count, and they can accept or decline there. The sender can cancel a pending invitation. The roster shows player heads and the current leader. Leaders can transfer leadership or confirm **Remove** to remove a member. If you leave, the shared record belongs to the party. What you see next depends on your new party or solo record.
+1. Open the **Quest Book → Party**, create a named party and invite an online player.
+2. Your friend receives a chat message naming you and the party. They can open **Party** to see pending invitations and accept or decline. You can cancel a pending invitation. Invites expire after ten minutes.
+3. Check the roster for your friend’s player head and the leader. A party holds up to eight members. The leader can transfer leadership or select **Remove** and confirm to remove a member.
+
+## Who owns the progress?
+
+The pack author sets **Progress sharing** for each quest.
+
+| Mode | Example | Who gets credit? |
+| --- | --- | --- |
+| **Player** | Discover a ruin. | Each player makes their own discovery and story choices. |
+| **Party** | Build a workshop together. | Members advance the party’s shared quest. An ungrouped player has a solo record for Party quests. |
+| **Community** | Stock the town storehouse. | Players across the server contribute to one goal. The quest can track who helped. |
+
+If you leave a party, its shared progress stays with that party. Your personal quests stay with you. Returning to the same world restores its unfinished objectives, completions and reward claims. Each new world starts fresh, even when it uses the same book.
 
 ## Who makes a story choice?
 
-At a Quest Board or Questing Villager, a Party leader can choose a branch on behalf of the group. Other members can read the conversation and contribute after acceptance. Community choices require an operator. Read the responses before committing, because an authored permanent choice carries forward into repeat cycles.
+At a Quest Board or Questing Villager, the party leader picks the branch for a Party quest. Other members can read the conversation and contribute once the quest is accepted. An operator makes Community choices. If the author makes a choice permanent, it carries forward when the quest repeats.
 
 ## Who gets the reward?
 
-Progress sharing and reward distribution are separate settings. Two players can finish one quest together and each have a reward to collect. Another quest might allow one claim for the whole team. Eligible party members can have an individual claim waiting even if they were offline when the quest finished. For a Community goal, check the contribution requirements in the journal.
+The author sets reward eligibility separately from shared progress. A Party quest could give each eligible member a prize or allow one claim for the whole team. With individual rewards, eligible members can collect later even if they were offline at completion. Joining the party afterwards does not grant earlier claims. For Community rewards, check the contribution requirements in the journal.
 
-[Getting Started](Getting-Started) · [Wiki home](Home)
+[Party rules and story choices](Party-Quests-and-Story-Choices) · [Collecting rewards](Objectives-and-Rewards#rewards-choices-and-delivery) · [Wiki home](Home)
