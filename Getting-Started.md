@@ -10,9 +10,9 @@ Choose the file for your **Minecraft version**. Each file supports the two loade
 
 ## Open your journal
 
-Use the blue **Quest Book** or press **J**. If another mod already uses J, open Minecraft's **Controls**, search for **Waybound**, and assign an unused key. In Waybound 1.0, a new world starts with the quest book supplied by its modpack. If the pack supplies no book, the journal starts empty. A pack that uses only **Quests** can hide the **Story** tab.
+Use the blue **Quest Book** or press **J**. If JourneyMap also uses J, open the blue book and choose **Settings → Key Binds** to change either shortcut. On your first visit, **Customize** opens appearance setup. A new world starts with the quest book supplied by its modpack. If the pack supplies no book, the journal starts empty. A pack that uses only **Quests** can hide the **Story** tab.
 
-In **Settings → Appearance**, choose the layout you prefer. **Default** is a connected quest tree you can pan and zoom. **MMORPG** puts the quest list beside the details. **Simple** gives you a compact list. Switching layouts keeps your progress and pins. The default **Minecraft** theme uses the GUI textures supplied by your active resource packs.
+In **Settings → Appearance**, choose the layout you prefer. **Quest tree** (Default) is a connected tree you can pan and zoom. **Chapters and details** (MMORPG) puts the quest list beside the details. **List** (Simple) gives you a compact list. Switching layouts keeps your progress and pins. The default **Minecraft** theme uses the GUI textures supplied by your active resource packs. The quest tree opens on your last chapter. Choose **Fit chapter** to bring the whole tree into view. [Change the canvas background](Themes-and-Portable-Packs#quest-frames-and-the-canvas).
 
 ## Pin a quest on screen
 
@@ -23,7 +23,7 @@ Use the **pin** on a quest to add it to your HUD. The Default layout shows a car
 1. Open an available quest and read its objectives. If a visible quest is locked, follow its prerequisite to see what comes first.
 2. Use the journal's filters to find tracked, completed and claimable quests.
 3. Complete each requirement as written. Holding an item and submitting it are different actions. A submission takes the items you hand in.
-4. Open the reward panel when the quest is complete. Some rewards arrive automatically, some let you choose a prize, and others wait for a claim. If your inventory fills up, make room and return for the remaining items.
+4. Press **Claim** on the completed quest’s page, or open **Rewards** for the whole book. Some rewards arrive automatically, some let you choose a prize, and others wait for a claim. If your inventory fills up, make room and return for the remaining items.
 
 When you rejoin the same world, you keep your progress on unfinished objectives, your completed quests and your reward claims, including after a server restart. Each new world has its own progress.
 
