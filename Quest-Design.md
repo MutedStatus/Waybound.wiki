@@ -1,6 +1,6 @@
 ## Create and activate your first quest
 
-Build a two-quest chapter, test its branches and publish it to the current world.
+For a worked example, [make Gather Timber unlock Build a Workbench](Creating-a-Quest-Book#make-a-two-quest-chapter). Use this reference when you want to control quest order, reuse a design or change an existing book.
 
 ### Start editing
 
@@ -8,7 +8,7 @@ Operators (permission level 2) open **J → Settings → Enable quest editing**.
 
 1. Create a chapter using the chapter controls or its context menu.
 2. Right-click empty canvas or the quest collection and choose New quest.
-3. Give the quest a readable title. Add objectives with the green plus; rewards are optional.
+3. Give the quest a title players will recognise. Use **+** beside **Objectives** to add the task. Add a reward if the quest should pay one.
 4. Use Details to write the description, select progress sharing and configure visibility.
 5. Press **Done** to validate and publish safe edits to the current world. If a change affects progress, review it before confirming.
 6. To share the book with future worlds, choose **Pack creator → Publish → This world and new worlds**. This writes the modpack’s starting book.
@@ -31,7 +31,7 @@ In **Preview as a player**, choose the fresh-player or all-completed view, or us
 
 [Organize your pack](Quest-Design#chapters-groups-and-pack-structure) · [Import existing definitions](Import-Formats-and-Review#import-workflow-and-review)
 
-## Chapters groups and pack structure
+## Chapters, groups and pack structure
 
 Organize quests, reuse templates and make updates without losing their identities.
 
@@ -53,13 +53,13 @@ Arrange selection can align centres, evenly space at least three quests or snap 
 
 ### Review the pack as a whole
 
-Pack creator → Advanced → Quest outline searches titles, IDs and review notes. It can flag disconnected quests, missing descriptions or unassigned groups. These are editorial notes: a deliberately standalone quest is **not automatically invalid**. Validation handles blocking definition and installed-resource problems.
+Pack creator → Advanced → Quest outline searches titles, IDs and review notes. It can flag disconnected quests, missing descriptions or unassigned groups. A disconnected quest can be intentional. Use these notes to check whether its placement matches your design. Validation handles blocking definition and installed-resource problems.
 
 Author readable fallback text for translation keys, check all three layouts and use a fresh-player preview to find accidental dead ends. Keep the complete pack within its supported transfer limits; importing in chapters does not raise those limits.
 
 [Steps and branching](Quest-Design#steps-branches-and-discoveries) · [Icons and presentation](Themes-and-Portable-Packs#themes-icons-and-custom-appearance)
 
-## Steps branches and discoveries
+## Steps, branches and discoveries
 
 Build ordered tasks and optional bonuses without blocking the main quest path.
 
