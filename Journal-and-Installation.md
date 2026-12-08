@@ -1,6 +1,6 @@
 ## Your first steps
 
-Open the journal, choose a layout, follow objectives and collect your rewards.
+Installing the mod? Start with [the matching Minecraft version and loader](Journal-and-Installation#choose-a-matching-build). If you are already in a world, use the blue Quest Book or press **J**.
 
 ### Open your journal
 
@@ -54,11 +54,11 @@ Create quests and Ponder lessons are supported on **Forge 1.20.1, Fabric 1.20.1 
 
 ### Downloads
 
-Check the selected file’s Minecraft version, loader and dependencies before installing.
+Choose the file for your Minecraft version, then check its loader and dependencies. [Download Waybound on CurseForge](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story)
 
 [Installation guide](Getting-Started#install-waybound) · [Backups and recovery](Server-Administration#saving-backups-and-troubleshooting)
 
-## Layouts tracking and controls
+## Layouts, tracking and controls
 
 Default, MMORPG and Simple show the same quests in three different ways.
 
@@ -76,7 +76,7 @@ Change the layout in **Settings → Appearance → Journal layout**. Each layout
 
 Waybound’s menu size and HUD size are independent of Minecraft’s GUI Scale. Fresh defaults are menu size 3 and HUD size 2. Short or narrow windows use compact detail pages so controls remain reachable. For optional shading behind entries, see [Row backgrounds under Appearance](Themes-and-Portable-Packs#choose-a-theme). High contrast and keyboard-control options are under Accessibility and controls.
 
-Tab focuses available controls. In creator mode, Shift+F10 opens actions for a focused quest. These supplement mouse editing; not every creator operation is a keyboard-only workflow.
+Tab focuses available controls. In creator mode, Shift+F10 opens actions for a focused quest. These shortcuts work alongside the mouse. Some creator actions still require a pointer.
 
 ### Tracker and notifications
 
