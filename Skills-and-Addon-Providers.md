@@ -1,6 +1,6 @@
-## Skills spells and optional providers
+## Skills, spells and optional providers
 
-Use only exact supported provider versions for progression rewards, casts and healing.
+Match your Minecraft version and loader to the table below before adding a skill or spell objective. For a server script or a mod that supplies its own objective, see [custom signals and addon providers](Skills-and-Addon-Providers#addon-providers-and-custom-signals).
 
 ### Available operations
 
@@ -13,7 +13,7 @@ The provider catalog includes LevelUP XP, Just Leveling aptitude levels, Pufferf
 | 1.21.1 NeoForge | LevelUP 1.21.1-neo-5; Just Leveling Fork 1.2.9; Iron’s 1.21.1-3.15.6 / 3.16.3; Spell Engine 1.10.7 |
 | 1.21.1 Fabric | Pufferfish 0.17.3; Spell Engine 1.9.9+1.21.1 |
 | 26.1.2 Fabric | Pufferfish 0.19.1; Spell Engine 1.10.9+26.1.2 |
-| 26.1.2 NeoForge | No enabled inspected combination for these new providers |
+| 26.1.2 NeoForge | These skill and spell integrations are unavailable on this target |
 
 ### Cast and healing rules
 
