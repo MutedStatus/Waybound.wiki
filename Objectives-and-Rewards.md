@@ -1,6 +1,6 @@
 ## Objectives and resource submissions
 
-Understand current-state checks, recorded events, visits and explicit submissions.
+Read the verb on the objective. **Have** checks what you hold, **Craft** counts making the item, and **Submit resources** hands it in. If the quest is already complete, [collect its reward](Objectives-and-Rewards#claim-a-quests-reward).
 
 ### Read what the objective actually requires
 
@@ -31,13 +31,13 @@ With Create installed on a supported target, objectives can require building a m
 
 Energy-delivery objectives accept power through Waybound’s **Task Screen**. Assign the objective before connecting power. Normal placement binds Party progress when grouped; sneak-placement binds Personal progress. Fabric input needs the compatible Team Reborn Energy API. The screen retains its original owner and quest attempt.
 
-Recipe shortcuts are available for objective items when the corresponding supported recipe-browser option is enabled. [Learn about ordered objectives](Quest-Design#steps-branches-and-discoveries).
+Click an objective’s item icon to look up its recipe in a supported browser. [Recipe browser settings](Maps-Recipes-and-Create#look-up-recipes) · [Ordered objectives](Quest-Design#steps-branches-and-discoveries)
 
 ## Claim a quest’s reward
 
 Open the completed quest and choose **Claim**, or use **Rewards** for the whole book. A choice reward asks you to select a prize. If an item cannot fit, other eligible rewards can pay immediately and the remaining items stay available after reconnecting.
 
-## Rewards choices and delivery
+## Rewards, choices and delivery
 
 Claim earned rewards, handle full inventories and understand shared entitlements.
 
