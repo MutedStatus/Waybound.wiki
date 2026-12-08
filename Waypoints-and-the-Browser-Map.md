@@ -40,10 +40,10 @@ The optional browser map displays **authorized** Player, Party and Community que
 
 ```text
 {
- "enabled": false,
- "port": 8767,
- "public_origin": "",
- "session_seconds": 1800
+  "enabled": false,
+  "port": 8767,
+  "public_origin": "",
+  "session_seconds": 1800
 }
 ```
 
