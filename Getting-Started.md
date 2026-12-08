@@ -1,6 +1,6 @@
 ## Install Waybound
 
-Choose the file for your **Minecraft version**. Each file supports the two loaders in its row. Install the same Waybound version on the server and on every player's client. On Fabric, also install the matching Fabric API.
+Choose the file for your Minecraft version and put it in the instance’s `mods` folder. On a server, every player and the server need the same Waybound version. Fabric also needs the matching Fabric API. [Download Waybound on CurseForge](https://www.curseforge.com/minecraft/mc-mods/waybound-quests-story)
 
 | Minecraft | Supported loaders | Java |
 | --- | --- | --- |
@@ -10,23 +10,28 @@ Choose the file for your **Minecraft version**. Each file supports the two loade
 
 ## Open your journal
 
-Use the blue **Quest Book** or press **J**. If JourneyMap also uses J, open the blue book and choose **Settings → Key Binds** to change either shortcut. On your first visit, **Customize** opens appearance setup. A new world starts with the quest book supplied by its modpack. If the pack supplies no book, the journal starts empty. A pack that uses only **Quests** can hide the **Story** tab.
+Press **J** or use the blue **Quest Book** you receive on first spawn. If J opens JourneyMap, use the book and open **Settings → Key Binds** to change either shortcut.
 
-In **Settings → Appearance**, choose the layout you prefer. **Quest tree** (Default) is a connected tree you can pan and zoom. **Chapters and details** (MMORPG) puts the quest list beside the details. **List** (Simple) gives you a compact list. Switching layouts keeps your progress and pins. The default **Minecraft** theme uses the GUI textures supplied by your active resource packs. The quest tree opens on your last chapter. Choose **Fit chapter** to bring the whole tree into view. [Change the canvas background](Themes-and-Portable-Packs#quest-frames-and-the-canvas).
-
-## Pin a quest on screen
-
-Use the **pin** on a quest to add it to your HUD. The Default layout shows a card with a progress bar, MMORPG shows a Quest Log with percentages, and Simple shows a checklist with objective counts. Under **Settings → Notifications and tracker**, choose **Pinned quest size** (1–4, default **2**) or move the tracker to another corner. [Compare the three tracker designs](Journal-and-Installation#tracker-and-notifications).
+A new world opens with the book supplied by its modpack. If the journal is empty, check the chapter and filters, then ask the pack author or server operator which book the world uses. Operators can create a quest, import a book or choose **Try the example**. A quests-only pack can hide the **Story** tab. [Create a starting book](Creating-a-Quest-Book#give-new-worlds-this-book)
 
 ## Follow a quest
 
-1. Open an available quest and read its objectives. If a visible quest is locked, follow its prerequisite to see what comes first.
-2. Use the journal's filters to find tracked, completed and claimable quests.
-3. Complete each requirement as written. Holding an item and submitting it are different actions. A submission takes the items you hand in.
-4. Press **Claim** on the completed quest’s page, or open **Rewards** for the whole book. Some rewards arrive automatically, some let you choose a prize, and others wait for a claim. If your inventory fills up, make room and return for the remaining items.
+1. Open an available quest. If it is locked, open a visible prerequisite to see what comes first.
+2. Read the objective. A **Have item** check lets you keep the items. **Submit resources** takes the items you hand in. Some jobs start with a conversation at a Quest Board or Questing Villager.
+3. When the quest is complete, choose **Claim** on its page or open **Rewards** for the whole book. Choose a prize if prompted. If your inventory is full, make room and collect the rest later.
 
-When you rejoin the same world, you keep your progress on unfinished objectives, your completed quests and your reward claims, including after a server restart. Each new world has its own progress.
+Use the journal filters to find tracked, completed or claimable quests. Quest Boards can offer the same jobs permanently or rotate them daily or weekly in game. Rejoining the same world restores unfinished objectives, completions and reward claims, including after a server restart.
 
-If the pack uses **Quest Boards**, check a board or talk to its **Questing Villager** for side jobs. The author can keep offers permanently or rotate them by in-game day or week.
+## Pin a quest on screen
 
-[Playing Together](Playing-Together) · [Wiki home](Home)
+Select the **pin** on a quest to follow it while you play. To move or resize the tracker, open **Settings → Notifications and tracker**. **Pinned quest size** ranges from 1 to 4 and starts at 2.
+
+| Journal layout | What you see in the book | What you see on the HUD |
+| --- | --- | --- |
+| **Quest tree** (Default) | Pan and zoom through connected quests. **Fit chapter** brings the whole tree into view. | A card with a progress bar. |
+| **Chapters and details** (MMORPG) | Read a quest alongside the chapter’s quest list when there’s room. | A Quest Log with completion percentages. |
+| **List** (Simple) | Scan a compact list and open a quest for details. | A checklist with objective counts. |
+
+Choose **Customize** on your first visit, or open **Settings → Appearance** later. You can switch layouts and keep your pins and progress. The journal remembers your last chapter. The default Minecraft theme uses your active GUI resource pack, and the quest tree starts semi-transparent. [Canvas backgrounds and quest frames](Themes-and-Portable-Packs#quest-frames-and-the-canvas) · [Tracker settings](Journal-and-Installation#tracker-and-notifications)
+
+[Play with friends](Playing-Together) · [Wiki home](Home)
