@@ -6,7 +6,7 @@ Carry supported FTB progress into the same world or review a transfer from a sto
 
 1. Stop the world and back up its complete directory.
 2. Keep the original `ftbquests/` and `ftbteams/` world folders.
-3. Import the matching quest book in Creator and activate the draft.
+3. Import the matching quest book in Pack creator and choose **Publish**.
 4. If FTB Quests is still installed, stop normally so it can finish saving, remove FTB Quests and its quest-specific addons, then reopen the same world with Waybound.
 
 Waybound checks on activation and server startup, before player journals refresh. It reads saved teams, including offline players, and transfers matching completions, supported partial progress and existing personal/shared reward claims. Existing Waybound progress takes precedence when a conflict requires review. The original source saves are retained.
@@ -61,6 +61,8 @@ Validate packs, manage web sessions and review uncertain rewards or submissions.
 | --- | --- |
 | `/waybound` | Displays the journal entry-point help. |
 | `/waybound validate <namespace:pack>` | Operator level 2. Validates the named JSON under `config/waybound/packs/`; **applies nothing to the world**. |
+| `/waybound quest complete <player> <quest_id>` | Operator level 2. Completes the quest for the online player and its applicable personal, party or community record. |
+| `/waybound quest reset <player> <quest_id>` | Operator level 2. Shows the affected scope and a confirmation command. Use its single-use token within 60 seconds. A reset preserves existing pins and reward records. |
 | `/waybound signal <player> <signal> <value>` | Operator level 2. Reports an absolute Custom-objective value, 0–1,000,000. |
 | `/waybound stage grant\|revoke <player> <stage>` | Operator level 2. Changes a namespaced Waybound stage. |
 | `/waybound web login` | Connected player. Issues a **short-lived, one-use code** for that player’s map. |
@@ -91,9 +93,9 @@ Protect the full world and diagnose missing quests, claims, resources and connec
 
 ### Supply the starting book for a modpack
 
-In the updated Waybound 1.0, an operator can open **J → Settings → Enable quest editing**, then **Pack creator** to build or import a book. Choose **Save draft** to continue editing later. To distribute the finished book, choose **Validate → Activate → This world and new worlds**. Include `config/waybound/quests/pack.json` in the modpack, along with any custom artwork resource pack. On a dedicated server, this path is relative to the server instance.
+An operator can open **J → Settings → Enable quest editing** and use **Pack creator** to build or import a book. **Done** validates and publishes safe changes in the current world. Choose **Work in a draft** to edit privately. To distribute the book, choose **Pack creator → Publish → This world and new worlds**. Include `config/waybound/quests/pack.json` and any custom artwork resource pack. On a dedicated server, the path is relative to the server instance.
 
-New worlds use the configured book and start with fresh progress. An existing Waybound world loads its own active book, objectives, party data and reward claims. To update just that save, activate its draft with **This world only**.
+New worlds use the configured book and start with fresh progress. An existing Waybound world loads its own active book, objectives, party data and reward claims. To update just that save, use **Publish → This world only**.
 
 ### Save the right thing
 
