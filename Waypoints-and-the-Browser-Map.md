@@ -1,6 +1,6 @@
 ## Quest destinations and terrain maps
 
-Mark authored destinations without loading distant chunks or replacing your map mod.
+To find a quest **in the world**, use a supported JourneyMap or Xaero terrain map. To read a quest tree **in a browser**, use the [browser quest map](Waypoints-and-the-Browser-Map#browser-quest-map).
 
 ### Choose a marker mode
 
@@ -40,16 +40,16 @@ The optional browser map displays **authorized** Player, Party and Community que
 
 ```text
 {
-  "enabled": false,
-  "port": 8767,
-  "public_origin": "",
-  "session_seconds": 1800
+ "enabled": false,
+ "port": 8767,
+ "public_origin": "",
+ "session_seconds": 1800
 }
 ```
 
 ### Sessions and privacy
 
-**Keep Minecraft connected**. Each player can hold **two browser sessions**, with a fixed configurable lifetime of 60–3,600 seconds. Log out ends that browser session; `/waybound web revoke` revokes your codes and all sessions. Disconnect, pack replacement, affected membership changes, service reload and server stop invalidate authorization. Old game projections become unavailable after 30 seconds.
+**Keep Minecraft connected**. Each player can hold **two browser sessions**, with a fixed configurable lifetime of 60–3,600 seconds. Logging out of the browser map ends that session. Use `/waybound web revoke` to revoke your codes and all your sessions. Disconnect, pack replacement, affected membership changes, service reload and server stop invalidate authorization. Old game projections become unavailable after 30 seconds.
 
 The page receives filtered quest data, not raw definitions, reward commands, dialogue actions, player UUIDs, party rosters or hidden links. It has no player-ID selector for reading another player’s state.
 
