@@ -1,23 +1,23 @@
 ## Create and activate your first quest
 
-Build a draft, validate it, preview the changes and activate it for your world.
+Build a two-quest chapter, test its branches and publish it to the current world.
 
-### Start an editable draft
+### Start editing
 
-In the updated Waybound 1.0, operators (permission level 2) open **J → Settings → Enable quest editing**. Editing starts off each time you join. All three layouts edit the same book. **Settings → Pack creator → First quest guide** walks you through creating a quest with illustrated examples.
+Operators (permission level 2) open **J → Settings → Enable quest editing**. Editing starts off each time you join. All three layouts edit the same book. **Settings → Pack creator → First quest guide** walks you through creating a quest with illustrated examples.
 
 1. Create a chapter using the chapter controls or its context menu.
 2. Right-click empty canvas or the quest collection and choose New quest.
 3. Give the quest a readable title. Add objectives with the green plus; rewards are optional.
 4. Use Details to write the description, select progress sharing and configure visibility.
-5. **Save draft**, then **Validate**. Resolve blocking problems before activation.
-6. Choose **Activate** and review the added, changed and removed quests. Select **This world only** for the current save, or **This world and new worlds** to also write the modpack’s starting book.
+5. Press **Done** to validate and publish safe edits to the current world. If a change affects progress, review it before confirming.
+6. To share the book with future worlds, choose **Pack creator → Publish → This world and new worlds**. This writes the modpack’s starting book.
 
 ### From draft to active quests
 
-**Save draft** preserves authoring work for this world. Publishing for new worlds also writes `config/waybound/quests/pack.json`. Keep quest, objective and reward IDs stable when updating live content. The activation preview identifies edits that can affect existing progress or earned rewards.
+Switch on **Pack creator → Work in a draft** to save privately when you press Done. Use **Publish** when ready. Keep quest, objective and reward IDs stable. If players have progress or rewards on a quest you want to retire, use **Archive**. Restoring the quest restores access to its history.
 
-To offer just **Quests**, open **Pack creator → Journal sections**, switch **Story Journal** off, leave **Quest Journal** on, then apply and activate. [Distribute the book with a modpack](Creating-a-Quest-Book#give-new-worlds-this-book).
+To offer just **Quests**, open **Pack creator → Journal sections**, switch **Story Journal** off, leave **Quest Journal** on, then apply and publish. [Distribute the book with a modpack](Creating-a-Quest-Book#give-new-worlds-this-book).
 
 A structurally valid book can activate while individual quests await a missing provider or author review. Players see why those quests are unavailable, and their dependants retain their requirements. Invalid structure, cycles, permissions and size limits still prevent activation.
 
