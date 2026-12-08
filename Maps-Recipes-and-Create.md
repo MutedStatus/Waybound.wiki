@@ -1,10 +1,16 @@
 ## Show a destination on a map
 
-With a supported **JourneyMap** or **Xaero** installation, open a quest's **Details → Quest map marker**. Choose **From objectives** for a location objective or a matching loaded entity. Choose **Fixed destination** to point to a specific dimension and coordinates, such as a village or arena. Choose **No marker** to hide that quest's marker.
+**Following a quest?** Open a supported JourneyMap or Xaero fullscreen map and select its quest marker. JourneyMap uses a large gold **!** and groups nearby markers as you zoom out. When several quests share a marker, pick one from the list of quest icons, coordinates and progress. Xaero draws the destinations with its own markers.
 
-Only visible, unlocked, unfinished quests supply destinations. A fixed marker gives directions to the authored location. A marker for an entity depends on that entity being loaded. If nothing appears, check the quest's state and marker setting first.
+**Adding a destination?** Edit the quest and open **Details → Quest map marker**.
 
-On JourneyMap, look for the large gold **!**. Nearby quest markers group as you zoom out. Select an individual marker to open the quest, or select a shared marker to see each quest’s icon, coordinates and progress. Choose the quest you want to read. Xaero shows Waybound destinations through its own map markers on supported versions.
+| Marker setting | When to use it |
+| --- | --- |
+| **From objectives** | Point to a location objective or a matching entity that is currently loaded. |
+| **Fixed destination** | Give players the dimension and coordinates of a particular village, arena or other place. |
+| **No marker** | Keep this quest off the terrain map. |
+
+Markers appear for visible, unlocked, unfinished quests. If one is missing, check the quest’s state, its marker setting and your map integration. [Map compatibility and marker rules](Waypoints-and-the-Browser-Map#optional-terrain-map-integrations)
 
 ## Look up recipes
 
@@ -23,4 +29,4 @@ Create integration is available on **1.20.1 Forge**, **1.20.1 Fabric** with Crea
 
 Server owners can enable Waybound's optional read-only map. While connected to an enabled server, use `/waybound web login`. Open the address supplied by the server and **paste the one-use code into the login form**. The map displays the quest progress you are authorized to see. Claim rewards and submit objectives in Minecraft. Remote access requires an HTTPS endpoint configured by the server owner.
 
-[Creating a Quest Book](Creating-a-Quest-Book) · [Wiki home](Home)
+[Set up the browser map](Waypoints-and-the-Browser-Map#enable-a-local-map) · [More Create examples](Create-Machines-and-Ponder) · [Wiki home](Home)
