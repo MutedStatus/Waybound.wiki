@@ -1,6 +1,6 @@
 ## Import workflow and review
 
-Preview a quest book, review missing content and activate a draft with its original identities.
+Preview a quest book, review missing content and publish a draft with its original identities.
 
 ### Convert another quest format
 
@@ -8,9 +8,9 @@ Preview a quest book, review missing content and activate a draft with its origi
 2. Copy the source definitions into a named folder under the server’s `config/waybound/imports/`. In singleplayer, use the game instance. Include the source language files, reward tables and relevant scripts.
 3. As an operator, open **Settings → Enable quest editing** in the Quest Book. Open **Pack creator → Import quests → Convert server import folder** and choose the source format and folder.
 4. Select all chapters or a smaller batch, then inspect the preview and diagnostics.
-5. Apply the reviewed conversion to the draft and select **Validate**. When ready, choose **Activate**. Select **This world only** to use the book in this save, or **This world and new worlds** to also create `config/waybound/quests/pack.json` for your modpack.
+5. Apply the reviewed conversion to the draft and select **Validate**. When ready, choose **Publish**. Select **This world only** to use the book in this save, or **This world and new worlds** to also create `config/waybound/quests/pack.json` for your modpack.
 
-Apply saves an editable draft. Activate makes it available to players. Chapter selection brings in missing prerequisites, including those in other chapters. The original source files are retained. For an existing FTB world, activation can also start the [automatic progress handover](Server-Administration#migrating-existing-ftb-progress).
+Applying a conversion gives you an editable draft. **Publish** lets you choose its destination. Turn on **Work in a draft** to keep these edits private when you exit the editor with **Done**. Chapter selection brings in missing prerequisites, including those in other chapters. The original source files are retained. For an existing FTB world, activation can also start the [automatic progress handover](Server-Administration#migrating-existing-ftb-progress).
 
 ### Review missing content
 
