@@ -1,37 +1,39 @@
 ## Make a two-quest chapter
 
-Open the blue Quest Book or press **J**, then choose **Settings → Enable quest editing**. Use a test world with cheats enabled or a server where you have operator permission level 2. Everyone starts in player mode when they join. Only operators see the editing switch.
+In this example, gathering four oak logs unlocks a quest to craft a crafting table. Work in a singleplayer test world with cheats enabled or on a server where you have operator permission level 2.
 
-The first time you enable editing, an illustrated guide walks you through making a quest. Reopen it from **Settings → Pack creator → First quest guide**. Default, MMORPG and Simple all edit the same book.
+1. Open the blue Quest Book or press **J**, then choose **Settings → Enable quest editing**. Editing starts off each time you join. On your first visit, the illustrated guide walks you through the editor. Reopen it under **Settings → Pack creator → First quest guide**.
+2. In **Story**, use **+** beside Chapters and name the chapter **First Camp**. For a quests-only book, create a quest type under **Quests** instead. In the Quest tree layout, right-click an empty spot and create **Gather Timber**.
+3. Open **Gather Timber** and choose **+** beside **Objectives**. Add an inventory check for four oak logs so players can keep them. To make it a delivery quest instead, use a submission. Under **Rewards**, you can add a torch or leave the quest without a reward.
+4. Create **Build a Workbench** and give it a crafting objective for one crafting table. Right-click **Build a Workbench**, choose **Add dependency**, then select **Gather Timber**. The line now leads from gathering logs to making the table.
 
-1. In **Story**, use **+** beside Chapters to create **First Camp**. For a quests-only book, create a quest type under **Quests** instead. On the Default canvas, right-click an empty spot and create a quest called **Gather Timber**.
-2. Open the quest and use **+** beside **Objectives**. Choose an item objective, select oak logs and set the amount to four. Use an inventory check if you want players to keep the logs. Use a submission if you want them to hand the logs in.
-3. Add a reward if you want one. For this example, choose an item reward and give the player a torch. Apply the changes in the editor.
-4. Create **Build a Workbench** with an objective of its own. Right-click this second quest, choose **Add dependency**, then click **Gather Timber**. Players now have a reason to follow the line between the two quests.
-
-The editor shows up to four objectives and four rewards at once. Each column has its own count and scrollbar. Scroll the column you want to inspect. You can edit the title, subtitle, description and hint together. Drag a node to place it, and use Undo or Redo to adjust a move.
+All three layouts edit the same book. In the tree, drag quests into place and use Undo or Redo to adjust a move. In a quest’s editor, you can update its title, subtitle, description and hint together. Objectives and rewards each show up to four entries at once and scroll independently.
 
 ## Unlock a branch before the whole quest finishes
 
-A prerequisite can point to an individual objective. For example, a long camp quest could ask for timber and shelter, while a carpentry branch unlocks as soon as the timber objective is complete. Select the source objective when editing the prerequisite. Leave the link at quest level when you want to wait for the entire quest.
+A prerequisite can also point to one objective. Suppose **First Camp** asks for both timber and shelter. Link a carpentry quest to the timber objective to unlock it while players are still building shelter. Link to the whole quest if both requirements should count.
 
 ## See what players will see
 
-In **Preview as a player**, choose **Custom progress → Start at a quest** and find the quest by name or ID. Open an objective and use **Mark complete in preview** to check which branch appears. **Undo last preview step** lets you try another path. Simulated progress and rewards stay in the preview.
+Open **Preview as a player → Custom progress → Start at a quest** and find **Gather Timber** by name or ID. Use **Mark complete in preview** on its objective. **Build a Workbench** should unlock. Use **Undo last preview step** to try again. The preview has its own simulated progress and rewards.
 
 ## Put the book into play
 
-Press **Done** in the journal editor to validate and publish safe edits to the current world. If changing a target would reset existing progress, review the affected quest before confirming. Changing only the required count keeps the counter.
+| What do you want to do? | In the editor |
+| --- | --- |
+| Let players use this edit now | Press **Done**. Waybound validates the edit and publishes safe changes to this world. If a change would reset progress, review the affected quest before confirming. Changing only the required count keeps the counter. |
+| Keep working privately | Turn on **Settings → Pack creator → Work in a draft**. **Done** now saves privately. **Validate** lists issues, and **Publish** lets you pick a destination when you’re ready. |
+| Show only the Quests tab | Under **Pack creator → Journal sections**, turn **Story Journal** off, leave **Quest Journal** on and choose **Apply**. Publish the change. Story chapters and their progress are preserved. |
 
-For private work, open **Settings → Pack creator → Work in a draft**. **Done** now saves privately. **Validate** lists issues and **Publish** opens a review with the publication destination. If a removed quest blocks publication, use **Restore quest** to recover that entry. **Reset draft to live book** discards all unpublished edits after confirmation. Keep a backup of the stopped world before updating a live pack.
-
-For a quests-only book, open **Journal sections**, turn **Story Journal** off, leave **Quest Journal** on and choose **Apply**. Publish the change to share it across all three layouts. Existing story chapters and their progress are preserved. Choose **Settings → Disable quest editing** when you want to play again.
+If removing a quest blocks publication, choose **Restore quest** to recover it. **Reset draft to live book** discards all unpublished edits after confirmation. Back up the stopped world before updating a live pack. Choose **Settings → Disable quest editing** to return to player mode.
 
 ## Give new worlds this book
 
-- **This world and new worlds** publishes the book to the current world and writes `config/waybound/quests/pack.json` in the server or singleplayer instance. Ship that file with your modpack. If the book uses custom artwork, include its resource pack too.
-- **This world only** publishes to the current save and keeps the existing default for future worlds.
+Open **Pack creator → Publish** and choose where the book belongs.
 
-These choices work with both authored and imported books. A new world starts with the supplied quests and fresh progress. Returning players resume from their world save, including unfinished objectives and claimed rewards. To move an existing world's progress, use a full world backup or the applicable [FTB migration workflow](Importing-FTB-Quests).
+- **This world only** updates the save you’re playing.
+- **This world and new worlds** also writes `config/waybound/quests/pack.json` in the server or singleplayer instance. Include this file in your modpack and ship any custom artwork in its resource pack.
 
-[Maps, Recipes and Create](Maps-Recipes-and-Create) · [Wiki home](Home)
+Authored and imported books both work this way. Each new world starts with fresh progress. Players returning to an existing Waybound world resume that world’s book, objectives and reward claims. To move an existing world with its history, use a full world backup. For FTB saves, follow the [player and team migration guide](Importing-FTB-Quests#bring-across-player-and-team-progress).
+
+[More quest design tools](Quest-Design) · [Share a book with its artwork](Themes-and-Portable-Packs#portable-packs-and-artwork) · [Wiki home](Home)
