@@ -6,7 +6,7 @@ Waybound lets you play and build quest books inside Minecraft. A book can guide 
 | --- | --- |
 | Install Waybound, open the blue Quest Book or track my first quest | [Getting Started](Getting-Started) |
 | Share progress with friends and understand who gets rewards | [Playing Together](Playing-Together) |
-| Create a two-quest chapter, test its branches and activate it | [Creating a Quest Book](Creating-a-Quest-Book) |
+| Create a two-quest chapter, test its branches and publish it | [Creating a Quest Book](Creating-a-Quest-Book) |
 | Give every new world the same quest book with fresh progress | [Publish a starting book](Creating-a-Quest-Book#give-new-worlds-this-book) |
 | Bring across an FTB book and its players’ existing progress | [Importing FTB Quests](Importing-FTB-Quests) |
 | Add a waypoint, look up a recipe or teach a Create machine | [Maps, Recipes and Create](Maps-Recipes-and-Create) |
