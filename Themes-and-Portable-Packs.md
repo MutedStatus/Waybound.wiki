@@ -1,6 +1,6 @@
-## Themes icons and custom appearance
+## Themes, icons and custom appearance
 
-Keep layouts independent of palettes and customize presentation through settings or resource packs.
+Choose a **layout** to change where quests appear. Choose a **theme** to change their colours and frames. To show the world behind the tree, go straight to [Canvas background](Themes-and-Portable-Packs#quest-frames-and-the-canvas).
 
 ### Choose a theme
 
@@ -10,15 +10,15 @@ Open Settings from the journal, Fabric’s **Mod Menu**, or the **Forge or NeoFo
 
 **Settings → Appearance** separates theme, layout, menu/HUD sizes, icon size, navigation and scenery. The quest tree starts semi-transparent. MMORPG starts with its chapter banner on, and Simple with its banner off. Saved preferences are local to the device and do not change server quest data.
 
-Under **Settings → Appearance → Row backgrounds**, **Off** (the default) shows the journal panel behind objectives, rewards and chapter captions. Choose **Theme** for the journal palette, **Dark** or **White** for a light tint, or **On hover** to highlight the row under the pointer. The setting carries across all three layouts.
+Under **Settings → Appearance → Row backgrounds**, **Off** (the default) shows the journal panel behind objectives, rewards and chapter captions. Choose **Theme** for the journal palette, **Dark** to shade the row, **White** to lighten it, or **On hover** to highlight only the row under the pointer. The setting carries across all three layouts.
 
 ### Quest frames and the canvas
 
 In the **Minecraft** theme, hearts, gears and other built-in shapes keep their outlines and use your pack’s button texture for the face and edges.
 
-Open **Settings → Appearance → Quest tree options → Canvas background**. The same choice applies when arranging a chapter in the editor.
+Open **Settings → Appearance → Quest tree options → Canvas background**. The tree starts **semi-transparent in every theme**. This preference also applies when arranging a chapter in the editor.
 
-- **Semi-transparent** shows the live world through a 50% tint in the active theme’s color. This is the default.
+- **Semi-transparent** shows the live world through a 50% tint in the active theme’s color.
 - **Solid color** fills the canvas. With a Minecraft GUI pack, the fill takes its color from the inventory slots.
 - **Scenery** uses the chapter’s static texture, an assigned animated background, or the resource pack’s panorama. A previously enabled scenery setting carries forward on upgrade.
 
@@ -61,7 +61,7 @@ The exporter does not extract assets from installed mod JARs, fetch images from 
 
 ### Import a Waybound ZIP
 
-1. Open Pack creator → Import quests → Portable ZIP on this device.
+1. As an operator, enable quest editing in Settings, then open **Pack creator → Import quests → Portable ZIP on this device**.
 2. Drop the ZIP on the window or enter its path, then choose **Read ZIP**.
 3. Review the contents and choose **Use this pack as draft**. On a small window, use the next-page arrow if necessary.
 4. Enable the newly installed `waybound-artwork-…` pack in Minecraft’s Resource Packs menu.
