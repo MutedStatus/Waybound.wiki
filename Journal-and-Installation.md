@@ -4,9 +4,9 @@ Open the journal, choose a layout, follow objectives and collect your rewards.
 
 ### Open your journal
 
-Waybound is a quest and story framework for Minecraft Java Edition. A new world opens with its modpack’s quest book if the author supplies one. Otherwise the journal starts empty. Use the **Quest Book** received on first spawn, or press `J`. If another mod uses that key, change Waybound’s journal binding in Minecraft’s Controls menu.
+Waybound is a quest and story framework for Minecraft Java Edition. A new world opens with its modpack’s quest book if the author supplies one. Otherwise the journal starts empty. Use the **Quest Book** received on first spawn, or press `J`. When JourneyMap uses the same key, open the book and choose **Settings → Key Binds** to change either binding.
 
-On first opening, choose a theme and layout, preview the settings and save. **Minecraft** is the initial theme for new players. These are **personal display preferences**. Switching layouts keeps your quests, rewards and server progress.
+On first opening, the journal takes you straight to the book. Choose **Customize** when you want to change the theme or layout. **Minecraft** is the initial theme. Quests, rewards and server progress carry across all three layouts.
 
 You can also open Waybound Settings through **Mod Menu on Fabric** or the **Forge or NeoForge mod list**, including Better Mods Button.
 
@@ -15,13 +15,13 @@ You can also open Waybound Settings through **Mod Menu on Fabric** or the **Forg
 1. Choose a chapter and open an available quest.
 2. Read its objectives, requirements and any acceptance dialogue.
 3. Complete the specified actions. Possession checks leave your items and XP intact. Use **Submit resources** when the quest asks for a hand-in.
-4. Open Rewards after completion. Make a selection when the reward asks you to choose, then claim it.
+4. Collect a quest’s payment with **Claim** on its page, or open **Rewards** for the whole book. Choose a prize when prompted. If an item does not fit, make room and collect the rest later.
 
 A locked quest can explain its unmet requirements and link to visible prerequisites. Hidden prerequisites stay anonymous until revealed. When you rejoin the same world, completed quests, unfinished objective counts and reward claims carry over. If the book is empty, ask the author which book the world should use. [Set up a book for new worlds](Creating-a-Quest-Book#give-new-worlds-this-book).
 
 ### Keep your next goal visible
 
-Pin quests to the tracker or enable smart tracking to suggest eligible nearby goals. Hiding the tracker keeps your pins. **Settings → Notifications and tracker** controls the tracker’s size and position, completion toasts and sound volume.
+Pin quests to the tracker or enable smart tracking to suggest eligible nearby goals. Hiding the tracker keeps your pins. **Settings → Notifications and tracker** controls the tracker’s size and position, completion toasts and sound volume. Completed pins show when a reward is ready and clear when you claim it. Several quests completed together share a notification.
 
 Continue with [the three journal layouts](Journal-and-Installation#layouts-tracking-and-controls), [objective rules](Objectives-and-Rewards#objectives-and-resource-submissions) or [reward claims](Objectives-and-Rewards#rewards-choices-and-delivery).
 
@@ -66,11 +66,11 @@ Default, MMORPG and Simple show the same quests in three different ways.
 
 | Layout | How it works |
 | --- | --- |
-| **Default** | A draggable quest tree with dependency connections. Drag to pan, scroll to zoom, and use Centre to return to your quests. |
-| **MMORPG** | A chapter/collection view with a quest list and a separate detail area when the window has room. Default and Expanded entry styles control list density. |
-| **Simple** | A single list with icons, status and progress. Select a quest to open details; Back or Escape returns to the list with its scroll position retained. Page Up/Down scrolls the list. |
+| **Quest tree** (Default) | A draggable quest tree with dependency connections. Drag to pan, scroll to zoom, and use Centre to return to your quests. |
+| **Chapters and details** (MMORPG) | A chapter/collection view with a quest list and a separate detail area when the window has room. Default and Expanded entry styles control list density. |
+| **List** (Simple) | A single list with icons, status and progress. Select a quest to open details; Back or Escape returns to the list with its scroll position retained. Page Up/Down scrolls the list. |
 
-Change the layout in **Settings → Appearance → Journal layout**. Each layout keeps its own chapter navigation, nesting and scenery preferences. Layouts are independent of colour themes and share the same objectives, rewards and creator forms.
+Change the layout in **Settings → Appearance → Journal layout**. Each layout keeps its own chapter navigation, nesting and scenery preferences. Layouts are independent of colour themes and share the same objectives, rewards and creator forms. In the quest tree, **Fit chapter** brings the whole chapter into view. The journal remembers the last chapter, and the tree background can show the world through the active theme. [Canvas background options](Themes-and-Portable-Packs#quest-frames-and-the-canvas).
 
 ### Scale and accessibility
 
