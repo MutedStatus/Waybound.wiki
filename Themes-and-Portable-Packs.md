@@ -8,13 +8,21 @@ Keep layouts independent of palettes and customize presentation through settings
 
 Open Settings from the journal, Fabric’s **Mod Menu**, or the **Forge or NeoForge mod list**, including Better Mods Button. Appearance previews also work from the main menu.
 
-**Settings → Appearance** separates theme, layout, menu/HUD sizes, icon size, navigation and scenery. Default starts with scenery off, MMORPG with scenery on, and Simple with scenery off. Saved preferences are local to the device and do not change server quest data.
+**Settings → Appearance** separates theme, layout, menu/HUD sizes, icon size, navigation and scenery. The quest tree starts semi-transparent. MMORPG starts with its chapter banner on, and Simple with its banner off. Saved preferences are local to the device and do not change server quest data.
 
 Under **Settings → Appearance → Row backgrounds**, **Off** (the default) shows the journal panel behind objectives, rewards and chapter captions. Choose **Theme** for the journal palette, **Dark** or **White** for a light tint, or **On hover** to highlight the row under the pointer. The setting carries across all three layouts.
 
 ### Quest frames and the canvas
 
-In the **Minecraft** theme, hearts, gears and other built-in shapes keep their outlines and use your pack’s button texture for the face and edges. The quest tree and the creator’s arrange screen use the colour inside an inventory slot behind the grid.
+In the **Minecraft** theme, hearts, gears and other built-in shapes keep their outlines and use your pack’s button texture for the face and edges.
+
+Open **Settings → Appearance → Quest tree options → Canvas background**. The same choice applies when arranging a chapter in the editor.
+
+- **Semi-transparent** shows the live world through a 50% tint in the active theme’s color. This is the default.
+- **Solid color** fills the canvas. With a Minecraft GUI pack, the fill takes its color from the inventory slots.
+- **Scenery** uses the chapter’s static texture, an assigned animated background, or the resource pack’s panorama. A previously enabled scenery setting carries forward on upgrade.
+
+**Chapter images** separately controls placed images, annotations and models in the journal. Changing the background leaves the chapter’s artwork and quest definitions in the book.
 
 You can change the quest frames and the canvas border independently in **Settings → Appearance**.
 
@@ -57,7 +65,7 @@ The exporter does not extract assets from installed mod JARs, fetch images from 
 2. Drop the ZIP on the window or enter its path, then choose **Read ZIP**.
 3. Review the contents and choose **Use this pack as draft**. On a small window, use the next-page arrow if necessary.
 4. Enable the newly installed `waybound-artwork-…` pack in Minecraft’s Resource Packs menu.
-5. **Save draft**, **Validate**, then review **Activate** on the server. Choose **This world only** for the current save, or **This world and new worlds** to also write `config/waybound/quests/pack.json`.
+5. **Save draft**, **Validate**, then review **Publish** on the server. Choose **This world only** for the current save, or **This world and new worlds** to also write `config/waybound/quests/pack.json`.
 
 When distributing a modpack, include the published `config/waybound/quests/pack.json` and the artwork resource pack. This gives new worlds the quest book automatically with fresh progress. A portable ZIP is useful when another creator will import the book in-game.
 
