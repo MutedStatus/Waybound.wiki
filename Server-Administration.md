@@ -27,12 +27,12 @@ The operator workflow below handles a different stopped source world or a blocke
 
 ```text
 config/waybound/progress-imports/my_pack/
- quests/data.snbt
- quests/chapters/*.snbt
- quests/reward_tables/*.snbt
- ftbquests/*.snbt
- ftbteams/player/*.snbt
- ftbteams/party/*.snbt
+  quests/data.snbt
+  quests/chapters/*.snbt
+  quests/reward_tables/*.snbt
+  ftbquests/*.snbt
+  ftbteams/player/*.snbt
+  ftbteams/party/*.snbt
 ```
 
 Keep the original filenames, including their JSON5 equivalents where used. Include reward tables and party folders when present. For fluid tasks, record the original loader in `quests/waybound-source.snbt`, using `{loader:"fabric"}`, `{loader:"forge"}` or `{loader:"neoforge"}`, matching the definition import.
