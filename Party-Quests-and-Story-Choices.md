@@ -1,6 +1,6 @@
-## Player Party and Community quests
+## Player, Party and Community quests
 
-Choose who owns progress and learn how membership and reward eligibility behave.
+The quest’s **Progress sharing** setting decides whose progress advances. Its reward setting decides who can claim. To get a group playing first, [invite a friend from the Party tab](Playing-Together#start-a-party).
 
 ### Three progress owners
 
@@ -28,7 +28,7 @@ Party eligibility is frozen on completion, including offline members; late joine
 
 A Party leader makes shared dialogue and timer/repeat choices. A Community quest requires an operator with **permission level 2** for those controls. Other eligible players can read the conversation and contribute after acceptance. See [dialogue](Party-Quests-and-Story-Choices#dialogue-boards-and-story-choices) and [timers and repetition](Party-Quests-and-Story-Choices#timers-retries-and-repeat-quests).
 
-## Dialogue boards and story choices
+## Dialogue, boards and story choices
 
 Offer quests through boards and villagers, then branch stories with recorded choices.
 
@@ -53,7 +53,7 @@ In a board’s Rotation settings, choose Off, Daily or Weekly and 1–32 offers 
 
 Offer rotation **does not reset completion** or make a quest repeatable. Configure [quest repetition](Party-Quests-and-Story-Choices#timers-retries-and-repeat-quests) separately. Use chapter recaps, milestones and reputation to connect the conversation to a larger story.
 
-## Timers retries and repeat quests
+## Timers, retries and repeat quests
 
 Separate timed attempts, manual repeats, reward-triggered repeats and board rotation.
 
