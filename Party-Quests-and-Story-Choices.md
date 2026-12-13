@@ -1,6 +1,6 @@
 ## Player, Party and Community quests
 
-The quest’s **Progress sharing** setting decides whose progress advances. Its reward setting decides who can claim. To get a group playing first, [invite a friend from the Party tab](Playing-Together#start-a-party).
+Your party decides **who works together**. The Adventurers’ Guild tracks **your own rank**. You can join either one on its own. For invitations, see [Playing Together](Playing-Together#start-a-party). For local work, go to [village requests](Party-Quests-and-Story-Choices#village-requests) or [join the guild](Party-Quests-and-Story-Choices#join-the-adventurers-guild).
 
 ### Three progress owners
 
@@ -12,21 +12,46 @@ The quest’s **Progress sharing** setting decides whose progress advances. Its 
 
 ### Create a party
 
-1. Open the **Quest Book**, select **Party** in the journal header and create a named party.
-2. Invite an online player. Chat identifies the inviter and party. The Party tab shows outstanding invites. A recipient can accept or decline, and a sender can cancel before acceptance.
+1. Open the **Quest Book** and select **Party and guild** in Settings. Packs with Guilds off show **Party**.
+2. Invite an online player. They can choose **Accept** or **Decline** in chat or open the invitations in the party screen. The sender can cancel a pending invitation.
 3. The leader can remove members or transfer leadership. Transfer leadership before leaving a party that still has other members.
 
-Parties are local to the world, support up to **eight members**, and invitations expire after **ten minutes**. The last member leaving disbands the party. **Joining does not merge earlier progress** from Player or solo quests.
+Parties belong to the world. The default limit is **eight members**. A pack can set it from 2 to 16 without removing anyone already in the party. Invitations expire after **ten minutes**. When the last member leaves, the party disbands. Joining keeps your personal and solo progress separate.
 
 ### Contribution rules matter
 
 Ordinary shared inventory objectives can combine eligible online inventories, while other sampled values often use the best member rather than summing unrelated levels or positions. Explicit imported inventory rules preserve their source’s highest-per-player or current-per-player semantics and never sum separate inventories. Event objectives contribute once to the shared objective.
 
-Party eligibility is frozen on completion, including offline members; late joiners do not gain previous claims. Community eligibility is based on recorded contributors. Keep the quest’s configured reward policy in mind, especially single-claim team rewards.
+The members present on the roster when a quest finishes qualify for party rewards, including offline members. The original team’s choices and claim history still apply if you leave, get removed or the party disbands. Moving to another party cannot pay the same team prize twice. Community quests use recorded contributions. Check the quest for any minimum contribution.
 
 ### Shared control
 
 A Party leader makes shared dialogue and timer/repeat choices. A Community quest requires an operator with **permission level 2** for those controls. Other eligible players can read the conversation and contribute after acceptance. See [dialogue](Party-Quests-and-Story-Choices#dialogue-boards-and-story-choices) and [timers and repetition](Party-Quests-and-Story-Choices#timers-retries-and-repeat-quests).
+
+## Village requests
+
+1. **Find a job.** Open a Quest Board near adult villagers or talk to a Questing Villager. An unconfigured board draws work from nearby professions. If the board is empty, check for villagers within 48 blocks. A board set up by the pack author may show only pack quests.
+2. **Read the note.** Check the giver, rarity, payment and deadline. Accept a delivery, hunt or visit. The tracker shows your next step. Hunts exclude mobs identified as coming from spawn eggs or spawners.
+3. **Collect payment.** Return to the giver or a board. Use **Hand in all** if several jobs are ready. Leave room for payment. Waybound checks the supplies and space before taking items. Ordinary deliveries skip damaged or modified equipment.
+
+Urgent jobs count down while you’re online. Giving up or missing the deadline leaves your items with you. An expired urgent job costs one point of village standing. There are five standing levels. Each step above the first adds 5% of the base emerald payment. Helping a villager can also improve their prices.
+
+Local offers rotate individually. By default they refresh after one Minecraft day and players outside the guild can hold four requests. Packs can choose 1–30 days and 1–16 active requests. Lowering the limit leaves accepted jobs in place.
+
+## Join the Adventurers’ Guild
+
+Use a **Quest Board within 48 blocks of a village bell**. Open the **Guild card** and choose **Join the guild**. You can join solo. Your card shows your points, next trial and perks. Return to a board near a bell when you qualify for a promotion trial.
+
+| Default ranks | What to look for |
+| --- | --- |
+| Novice | Complete quests and local contracts. Earlier completions can give up to 300 points when you join. |
+| Apprentice | Pick **Slayer**, **Gatherer**, **Artisan** or **Explorer**. Matching requests give 25% more points by default. You can change speciality at a guild hall. |
+| Journeyman, Adept and Expert | Check the card for rarer jobs, more active requests and extra offer refreshes. |
+| Master and Grandmaster | From Master, you can choose a second speciality and hand in requests remotely. |
+
+By default a first completion earns 10 points. Each Minecraft day, the first three repeats pay full points, the next three pay half and further repeats pay a tenth, with a minimum of one on paid jobs. A reset cannot restore a first-completion award. Eligible party members can earn credit while offline. Community quests credit contributors.
+
+Pack creators can [switch Guilds, Questing Villagers and Quest Boards on or off separately](Creating-a-Quest-Book#choose-which-features-to-use).
 
 ## Dialogue, boards and story choices
 
@@ -35,21 +60,21 @@ Offer quests through boards and villagers, then branch stories with recorded cho
 ### Add an acceptance conversation
 
 1. Open a quest’s **Details → Dialogue**.
-2. Enable dialogue, write the conversation and add up to **four choices**.
+2. Enable dialogue, write each speaker’s lines and add up to **four choices**. You can reserve a reply for players who have completed another quest.
 3. Mark at least one choice as accepting the quest. A decline choice closes the conversation without acceptance.
 4. Apply the edit and publish it, then include the quest in a Quest Board’s offer pool.
 
-The Quest Board shows each offer’s emblem and a preview of its dialogue or next objective. At a Questing Villager, select a quest anywhere along its row to read the offer. Both present the conversation before acceptance. An unemployed adult villager can claim an accessible Quest Board through normal workstation behaviour. The server validates the current nearby board/villager session and the offered quest; stale interactions cannot accept a quest for a newly joined party.
+A Quest Board shows each offer’s emblem and a preview of the dialogue or next objective. At a Questing Villager, select the offer to read it before accepting. An unemployed adult villager can claim an accessible Quest Board as a workstation. If you change parties while reading an offer, reopen it so the server can check the new party.
 
 ### One choice for the progress owner
 
-Player choices affect that player. The Party leader chooses once for the party; an operator chooses once for Community progress. Accepted shared choices persist across repetition. A branch requiring a recorded choice must use the **same ownership** as its source quest.
+Player choices affect that player. The leader chooses once for a Party quest. An operator chooses for a Community quest. Accepted shared choices carry through repeats. A branch that requires a recorded choice needs the **same progress owner** as its source quest.
 
-Choices can grant their own rewards and unlock branches. Consequential permanent choices can ask for confirmation before acceptance. Declining does not accept the quest or issue its choice rewards; choosing again never grants the same recorded choice reward twice.
+Choices can give rewards or unlock branches. Read the confirmation before committing to a permanent choice. Declining leaves the quest unaccepted and pays nothing. Reopening a conversation cannot pay the same recorded choice twice.
 
 ### Rotate offers
 
-In a board’s Rotation settings, choose Off, Daily or Weekly and 1–32 offers per cycle. Daily is 24,000 elapsed game ticks; weekly is seven such days. The schedule pauses when the world stops ticking. Normal unlock rules can reduce the number of offers visible to a player.
+For **pack quests**, sneak and right-click the board with editing enabled. Search for the quests to offer. A board can show pack quests, local requests or both. For the pack quest pool, choose Off, Daily or Weekly and 1–32 offers per cycle. A day takes 24,000 game ticks. The schedule pauses when the world stops ticking. Unlock rules still apply.
 
 Offer rotation **does not reset completion** or make a quest repeatable. Configure [quest repetition](Party-Quests-and-Story-Choices#timers-retries-and-repeat-quests) separately. Use chapter recaps, milestones and reputation to connect the conversation to a larger story.
 
@@ -59,13 +84,13 @@ Separate timed attempts, manual repeats, reward-triggered repeats and board rota
 
 ### Timed attempts
 
-Use quest **Details → Timing → Time limit and repeat**. A timed quest starts through its explicit control or applicable acceptance dialogue. Its server deadline **continues while players are offline**. An expired attempt cannot complete; Retry clears attempt progress and starts a new cycle, so an old submission receipt cannot refill the new attempt.
+For an **authored quest**, open **Details → Timing → Time limit and repeat**. Start the attempt from its control or acceptance conversation. The server deadline continues while players are offline. A pack can also end an attempt on death and require a wait before retrying. Retrying clears the attempt’s progress. **Submitted items are not refunded.** Urgent village requests use a separate clock that runs while you’re online.
 
 Player quests are controlled by their player. Party leaders control shared Party attempts, and permission-level-2 operators control Community attempts. The same ownership rules apply to start, retry and manual repeat.
 
 ### Manual repetition
 
-A manual repeat must satisfy its cooldown and reward-handling requirements. It clears objective counts, stages, bonuses and Community contribution records for the new cycle. The **committed dialogue choice remains**. Every completed recipient’s reward entitlement must be journalled before a manual reset replaces the completion snapshot, including offline recipients.
+An author can cap repeats or ask for a streak of consecutive days or weeks in UTC. Weeks begin on Monday. After the cooldown and reward checks, a manual repeat clears objectives, stages, bonuses and contribution counts for the new attempt. The dialogue choice stays recorded. Waybound saves each member’s earned rewards before resetting the attempt, including anyone offline.
 
 ### Imported reward-triggered repetition
 
