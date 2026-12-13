@@ -15,6 +15,8 @@ The provider catalog includes LevelUP XP, Just Leveling aptitude levels, Pufferf
 | 26.1.2 Fabric | Pufferfish 0.19.1; Spell Engine 1.10.9+26.1.2 |
 | 26.1.2 NeoForge | These skill and spell integrations are unavailable on this target |
 
+**Cobblemon.** On Minecraft 1.21.1, the integration targets Cobblemon 1.7.3. A quest can check a Pokémon’s species or level in the player’s carried party. Stored Pokémon do not count. In-game compatibility with that build still needs verification.
+
 ### Cast and healing rules
 
 Iron’s counts matching accepted cast events, including recasts and continuous pulses. Spell Engine counts **completed releases by default**; its optional channel setting counts successful channel pulses individually. Starting or cancelling a cast does not satisfy the default completed-release rule. Acceptance, ownership, stage, sequence and timer gates still apply.
@@ -35,6 +37,8 @@ Extend Waybound on the server with typed objectives and durable reward handlers.
 
 Custom and Stage objectives offer simple server-authoritative hooks. `WayboundObjectives.reportCustom` reports an absolute current value for a namespaced signal; it is not an increment. `setStage` grants or revokes a named player/world stage, and `hasStage` reads it. Report only **verified server state**.
 
+Java addons and KubeJS server scripts can listen for quest starts, objective progress, completions, reward claims and stage changes. They can query visible quests, complete a quest or request a confirmed reset. A reset keeps the original claim history.
+
 Custom values are bounded to 0–1,000,000 and only eligible active objectives accept them. Re-report current values when login/unlock behaviour requires it. Stage grants persist; revoking a stage can stop an unfinished requirement but does not revoke earned completion.
 
 ### Typed provider registration
@@ -42,6 +46,8 @@ Custom values are bounded to 0–1,000,000 and only eligible active objectives a
 `dev.muted.waybound.api.WayboundAddons` registers objective and reward providers with namespaced IDs, labels, icons, help and generated fields. Field kinds are TEXT, ID, INTEGER and BOOLEAN, with at most 16 fields. `count` is reserved. Missing providers, duplicate identities and invalid definitions are rejected.
 
 Build against the exact Waybound/Minecraft/loader target and use its lifecycle adapter. The API is **experimental** and is not a promise of binary compatibility across loaders or versions. Do not shade Waybound or assume a public Maven coordinate. Keep client-only classes out of common/server providers.
+
+On the server thread, `WayboundAddons.guildRank(ServerPlayer)` returns an `Optional<String>` containing the rank ID. It is empty when guilds are disabled or the player has not joined. `WayboundEvents.listen` receives `guild_promoted` after a successful trial. Its key is the new rank ID. Treat this as a notification so a listener does not pay the promotion reward again.
 
 ### Objective and reward responsibilities
 
