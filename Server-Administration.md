@@ -1,3 +1,27 @@
+## Upgrade from Waybound 1.1 to 2.0
+
+**Stop the game or server and back up the whole world first.** Waybound 2.0 upgrades the progress format to schema 6. Keep the complete 1.1 backup and mod set for rollback. Opening a converted world with 1.1 is unsafe.
+
+1. Copy the stopped world, `config/waybound/`, client preferences, key bindings, artwork and mod list. Verify the backup and test on a separate copy.
+2. Keep the same Minecraft version and loader. Replace the Waybound file on the server and every client. The 2.0 network protocol is 27. Fabric also needs the matching Fabric API.
+3. Open the world’s existing book. **Skip the FTB importer** when upgrading a Waybound world. Compare a partially completed quest, party roster, pins, claimed and unclaimed rewards, board offers and any unpublished draft.
+4. Restart the test server, rejoin and check those records again. Read the log before using the update on the live world. If you need to go back, restore the entire pre-upgrade backup together.
+
+An older book starts with the guild, villagers and boards enabled unless it specifies otherwise. Existing boards keep their configured quests. [Choose which features players can use](Creating-a-Quest-Book#choose-which-features-to-use).
+
+### Changing Minecraft versions
+
+Changing Minecraft versions is a separate migration. On a **Fabric 1.21.1 to 26.1.2** move, the journal can open empty because the new server looks for the saved data in a different folder. Stop there. Do not publish an empty replacement.
+
+For this Fabric move, begin with another verified copy of the stopped 1.21.1 world. Before the first 26.1.2 start, check that both source files exist and both destinations are absent. Create the destination folder in the copy and copy these two files, keeping the originals.
+
+| Source inside the copied world | Destination inside the same copy |
+| --- | --- |
+| `data/waybound.dat` | `dimensions/minecraft/overworld/data/waybound/progress.dat` |
+| `data/waybound_stages.dat` | `dimensions/minecraft/overworld/data/waybound/stages.dat` |
+
+If a source is missing or either destination exists, stop and compare backups. Keep the rest of the world intact, including the reward and hand-in journals. Check stages as well as progress and claims on the working copy. This procedure covers that Fabric pair only.
+
 ## Migrating existing FTB progress
 
 If you are taking over the **same world**, use the automatic handover below. For a **different world**, start with the [manual transfer procedure](Server-Administration#manual-transfer-from-a-copied-world). To give a new world quests and fresh player records, [supply a starting book](Server-Administration#supply-the-starting-book-for-a-modpack).
@@ -13,9 +37,9 @@ Waybound checks on activation and server startup, before player journals refresh
 
 ### Review the transfer
 
-Open **Pack creator → Player progress migration**. Dated reports show matched quests, completions, partial objectives, claimed rewards and entries requiring review. A preview describes the proposed transfer. An applied report records a committed transfer. Reports are also saved under the world’s `data/waybound-import-previews/`.
+Open **Pack creator → Tools → Player progress migration** with import and admin access. Dated reports distinguish a preview from an applied transfer. Compare matched completions, partial objectives and reward claims. The review separates blocked quests and teams with uncertain ownership from eligible records. Reports are also saved under the world’s `data/waybound-import-previews/`.
 
-Matching personal tracker pins and supported auto-pin preferences transfer. Hidden quests appear when they become visible. Players can change **Auto-pin available quests** under Accessibility and controls; retries preserve those choices.
+Matching personal tracker pins and supported auto-pin preferences transfer. Hidden quests appear when their visibility rules allow it. A retry preserves personal tracking choices.
 
 Supported repeatable quests retain their cycle, partial progress, cooldown and claim ownership. Ambiguous history holds the affected quest for review while unrelated quests continue. Keep the complete records when diagnosing a hold.
 
@@ -43,28 +67,40 @@ Keep the original filenames, including their JSON5 equivalents where used. Inclu
 /waybound progress-import preview my_pack
 ```
 
-The manual commands require **operator level 4**. Review the destination report under `data/waybound-import-previews/`. If valid, use the **exact apply command and token** returned by preview. Changes to source input, definitions, destination progress or membership invalidate that token.
+The manual commands require **operator level 4** by default. Check the destination report under `data/waybound-import-previews/`. If valid, use the **exact apply command and token** returned by preview. Changes to the source, definitions, destination progress or membership invalidate that token.
 
 Supported partial/completed tasks, party ownership and claimed personal/shared rewards are preserved together. Reapplying the same history is refused. Unknown formats, missing identities, conflicting or locked teams, changed gameplay, existing destination progress and unrepresentable progressed-repeat histories remain blockers.
 
 ### Recovery
 
-Migrated saves use schema 5 and cannot be safely opened by older builds. **Restore the whole stopped-world backup** if needed, not only a progress file or reward journal. Preserve reports and unsuccessful-write evidence for diagnosis.
+For recovery, restore the whole stopped-world backup. Never combine player records, reward receipts and hand-ins from different points in time. Keep the reports and failed-write logs for diagnosis.
 
 ## Server commands and permissions
 
-To complete or reset a quest, use the commands below with an online player and the quest ID. The reset command shows which personal, party or community record it would affect and asks for confirmation. A reset keeps existing pins and reward records. Completing the reset quest again does not issue a second copy of a reward already paid for that attempt.
+Open **Quest administration** from Settings or the **Pack creator** settings page. Find the online player, party and quest. Check whose record will change before confirming a completion or reset. The world activity log records administrative progress changes. Resetting keeps pins and claims. Completing that attempt again cannot pay a second copy.
+
+By default, operators at level 2 have these permissions. A server can delegate them individually through LuckPerms. Waybound checks access again when the action runs.
+
+| Permission | What it allows |
+| --- | --- |
+| `waybound.edit` | Create and edit the quest draft. |
+| `waybound.publish` | Publish with edit access. Changes to command or script payouts also need operator approval. |
+| `waybound.import` | Import a book with edit access. The progress migration screen also checks admin access. |
+| `waybound.admin` | Inspect progress, manage quests and review payments and submissions. |
+
+The separate manual progress transfer commands use `waybound.progress-import` and default to level 4.
 
 ### Player and operator commands
 
 | Command | Purpose / access |
 | --- | --- |
 | `/waybound` | Displays the journal entry-point help. |
-| `/waybound validate <namespace:pack>` | Operator level 2. Validates the named JSON under `config/waybound/packs/`; **applies nothing to the world**. |
-| `/waybound quest complete <player> <quest_id>` | Operator level 2. Completes the quest for the online player and its applicable personal, party or community record. |
-| `/waybound quest reset <player> <quest_id>` | Operator level 2. Shows the affected scope and a confirmation command. Use its single-use token within 60 seconds. A reset preserves existing pins and reward records. |
-| `/waybound signal <player> <signal> <value>` | Operator level 2. Reports an absolute Custom-objective value, 0–1,000,000. |
-| `/waybound stage grant\|revoke <player> <stage>` | Operator level 2. Changes a namespaced Waybound stage. |
+| `/waybound validate <namespace:pack>` | Edit access. Checks the named JSON under `config/waybound/packs/` without applying it. |
+| `/waybound quest complete <player> <quest_id>` | Admin access. Completes the applicable personal, party or community record for the online player. |
+| `/waybound quest reset <player> <quest_id>` | Admin access. Review the affected record and use the single-use confirmation within 60 seconds. Existing pins and payments stay recorded. |
+| `/waybound quest test <player> <quest_id> [percent]` | Admin access. Omit the percentage to check completion. Use 1–99 to test a progress threshold, for example to open a gate halfway through a community build. |
+| `/waybound signal <player> <signal> <value>` | Admin access. Reports an absolute Custom-objective value, 0–1,000,000. |
+| `/waybound stage grant\|revoke <player> <stage>` | Admin access. Changes a namespaced Waybound stage. |
 | `/waybound web login` | Connected player. Issues a **short-lived, one-use code** for that player’s map. |
 | `/waybound web revoke` | Connected player. Revokes their outstanding web codes and sessions. |
 | `/waybound web status` / `reload` | Operator level 2. Reads status or reloads world-local configuration; reload revokes sessions. |
@@ -81,11 +117,13 @@ To complete or reset a quest, use the commands below with an online player and t
 /waybound submissions resolve <id> confirmed-unconsumed <reason>
 ```
 
-These recovery commands require **operator level 2**. **Inspect player inventory/XP and any external provider state** before choosing a resolution. A recorded reason is part of the recovery action. **Do not mark a claim undelivered** merely to issue a replacement when it may already have taken effect.
+These commands need admin access. Inspect inventory, XP and external provider records before resolving an uncertain delivery. Record why you chose that outcome. If the records themselves are damaged, stop and back up all files together before using `/waybound rewards repair` or `/waybound submissions repair`. Keep the log. Repairing the files cannot establish whether an external reward reached a player.
+
+**Give back reward** in Quest administration can replace one eligible personal item or XP payout once. The original stays claimed. Shared, repeatable, scripted, split or uncertain payments are excluded. Never mark a claim undelivered to generate a replacement.
 
 ### Progress migration
 
-Supported FTB progress in the same world transfers automatically on activation or startup, with reports in Creator. For a separate stopped copy, `/waybound progress-import preview <folder>` and its token-bearing apply command require operator level 4. Follow the [complete migration workflow](Server-Administration#migrating-existing-ftb-progress).
+Supported FTB progress in the same world transfers automatically on activation or startup, with reports in Creator. For a separate stopped copy, `/waybound progress-import preview <folder>` and its token-bearing apply command default to operator level 4. Follow the [complete migration workflow](Server-Administration#migrating-existing-ftb-progress).
 
 ## Saving, backups and troubleshooting
 
@@ -93,7 +131,7 @@ To preserve ongoing play, back up the complete stopped world. To distribute just
 
 ### Supply the starting book for a modpack
 
-An operator can open **J → Settings → Enable quest editing** and use **Pack creator** to build or import a book. **Done** validates and publishes safe changes in the current world. Choose **Work in a draft** to edit privately. To distribute the book, choose **Pack creator → Publish → This world and new worlds**. Include `config/waybound/quests/pack.json` and any custom artwork resource pack. On a dedicated server, the path is relative to the server instance.
+With editing access, open **J → Settings → Pack creator → Enable quest editing**. With publish access, **Done** checks and publishes safe live edits to the current world. Use **Draft mode** to keep changes unpublished. Choose **Pack creator → Publish → This world and new worlds** to create `config/waybound/quests/pack.json`. Include that file and the artwork resource pack in the modpack. Dedicated servers use their own instance folder.
 
 New worlds use the configured book and start with fresh progress. An existing Waybound world loads its own active book, objectives, party data and reward claims. To update just that save, use **Publish → This world only**.
 
@@ -110,6 +148,8 @@ New worlds use the configured book and start with fresh progress. An existing Wa
 
 A definition export is **not a progress backup**. **Save and stop the world**, then copy the **entire world directory** so player data, party membership, rewards and submission journals belong to the same moment. Keep a separate working copy for upgrades and migrations. Do not delete journals or mix files from different backups.
 
+Include **every segment** of the reward and submission journals. A warning at 75% capacity gives you time to check them. Publication history keeps the latest 32 snapshots and all snapshots from the past seven days. Keep a full stopped-world backup as well.
+
 ### Common problems
 
 **The journal is empty**
@@ -118,11 +158,11 @@ In a new world, check that the instance contains `config/waybound/quests/pack.js
 
 **A converted pack will not activate**
 
-Open the validation report and resolve structural, cycle, permission or size errors. Structurally valid books can activate with individual quests unavailable. Those quests explain the missing provider or rule requiring review.
+Choose **Check for problems** in Pack creator. Resolve structural, cycle, permission and size errors first. A valid book can be published with individual quests locked. Review the missing provider or unsupported rule before changing those quests.
 
 **Applying an FTB import fails on Windows**
 
-An intermittent failure can occur while saving the migration source snapshot. Keep the source files and diagnostic log, then retry through Creator. Report repeated failures. The cause remains under investigation.
+Waybound retries brief file locks. If **Accept** still fails, keep the source and log, check that the draft and source are current and preview again. Use **Copy path** to find the server report when available.
 
 **An image or icon is missing**
 
@@ -142,6 +182,6 @@ Check the Minecraft version, loader and required dependencies. Install matching 
 
 ### Report a reproducible issue
 
-Record the **Waybound, Minecraft, loader, Java and relevant optional-mod versions**; the action, expected result and actual result; and a sanitized log or screenshot. Reproduce on a disposable copy when possible. Do not include login codes, private addresses or unrelated player data. Downgrade and cross-loader save migration are not certified recovery paths.
+Include the Waybound, Minecraft, loader, Java and relevant mod versions. Describe what you did, what you expected and what happened. Reproduce on a disposable copy when possible. Remove login codes, private addresses and unrelated player data from screenshots and logs.
 
 [Wiki home](Home) · [Report an issue](https://github.com/MutedStatus/Waybound/issues/new/choose)
