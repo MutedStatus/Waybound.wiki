@@ -1,4 +1,4 @@
-In **Waybound 2.0**, press **J**, use the blue **Quest Book** or click its button beside the recipe book in your inventory. A modpack can supply a book for new worlds. Creators can build or import one in-game.
+In **Waybound 2.1**, press **J**, use the blue **Quest Book** or click its button beside the recipe book in your inventory. A modpack can supply a book for new worlds. Creators can build or import one in-game.
 
 ## Start here
 
@@ -10,7 +10,7 @@ In **Waybound 2.0**, press **J**, use the blue **Quest Book** or click its butto
 | Make a book for a modpack | [Build a two-quest chapter](Creating-a-Quest-Book), [choose which features to use](Creating-a-Quest-Book#choose-which-features-to-use) or [give new worlds a finished book](Creating-a-Quest-Book#give-new-worlds-this-book) |
 | Replace FTB Quests in an existing world | [Import the book](Importing-FTB-Quests#bring-across-the-book), then [carry over player and team progress](Importing-FTB-Quests#bring-across-player-and-team-progress) |
 | Use a map, recipe browser or Create lesson | [Find a destination, look up a recipe or teach a machine](Maps-Recipes-and-Create) |
-| Update an existing Waybound world | [Back up and upgrade from 1.1 to 2.0](Server-Administration#upgrade-from-waybound-11-to-20) |
+| Update an existing Waybound world | [Update from 2.0 or 1.1](Server-Administration#update-to-waybound-21) |
 
 **My journal is empty.** Check the selected chapter and filters. In a new world, check whether the pack supplies a starting book. An operator can create a first quest, try the example or import a book. [Empty journal help](Server-Administration#common-problems)
 
