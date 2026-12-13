@@ -14,7 +14,9 @@ Markers appear for visible, unlocked, unfinished quests. If one is missing, chec
 
 ## Look up recipes
 
-Click the **item icon** beside an item objective to see recipes that **produce that item**. The journal can open **EMI**, **JEI** or a supported version of **Roughly Enough Items (REI)**. For JEI, enable **Settings → Appearance → JEI integration** in Waybound first. If nothing opens, check the installed browser’s compatibility with your loader and whether it has a recipe for the item.
+Click the **item icon** beside an objective to see recipes that make it. With a compatible **EMI**, **JEI** or **Roughly Enough Items (REI)** installation, hover over an objective item, reward item or item in the interactive tracker. Press **R** for recipes or **U** for uses. For JEI, enable **Settings → Look → JEI integration** first.
+
+**Looking for a quest that uses an item?** Check its tooltip for **Used in quests**. Hold **Shift** and press your journal key over the item. If several revealed quests mention it, choose one from the list. This shortcut works separately from the recipe viewer.
 
 ## Teach a Create machine
 
