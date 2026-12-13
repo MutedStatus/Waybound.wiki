@@ -34,13 +34,15 @@ A Party leader makes shared dialogue and timer/repeat choices. A Community quest
 2. **Read the note.** Check the giver, rarity, payment and deadline. Accept a delivery, hunt or visit. The tracker shows your next step. Hunts exclude mobs identified as coming from spawn eggs or spawners.
 3. **Collect payment.** Return to the giver or a board. Use **Hand in all** if several jobs are ready. Leave room for payment. Waybound checks the supplies and space before taking items. Ordinary deliveries skip damaged or modified equipment.
 
+Open **Requests** at the bottom left of the journal to check your jobs and village standing or dismiss an expired request. The icon appears when there is something to view. The tooltip counts only active requests and leaves out zero.
+
 Urgent jobs count down while you’re online. Giving up or missing the deadline leaves your items with you. An expired urgent job costs one point of village standing. There are five standing levels. Each step above the first adds 5% of the base emerald payment. Helping a villager can also improve their prices.
 
 Local offers rotate individually. By default they refresh after one Minecraft day and players outside the guild can hold four requests. Packs can choose 1–30 days and 1–16 active requests. Lowering the limit leaves accepted jobs in place.
 
 ## Join the Adventurers’ Guild
 
-Use a **Quest Board within 48 blocks of a village bell**. Open the **Guild card** and choose **Join the guild**. You can join solo. Your card shows your points, next trial and perks. Return to a board near a bell when you qualify for a promotion trial.
+Use a **Quest Board within 48 blocks of a village bell**. Open the **Guild card** and choose **Join the guild**. You can join solo. Your card shows your points, next trial and perks. Return to a board near a bell when you qualify for a promotion trial. Offers show base guild points. The trial preview includes your village standing bonus.
 
 | Default ranks | What to look for |
 | --- | --- |
