@@ -23,7 +23,7 @@ A locked quest can explain its unmet requirements and link to visible prerequisi
 
 ### Keep your next goal visible
 
-Pin a locked destination to follow the steps you can complete now. Choose **Still needed** for the combined shopping list across your pins. Drag entries or use **Shift+Up/Down** to put them in order. Collapse a long entry to save space. The tracker remembers that order and hides while the F3 debug screen is open.
+Pin a locked destination to follow the steps you can complete now. Open **Settings → Tracker and messages → Pinned quests** to organise your pins. Choose **Still needed** for the combined shopping list across your pins. Drag entries or use **Shift+Up/Down** to put them in order. Collapse a long entry to save space. The tracker remembers that order and hides while the F3 debug screen is open.
 
 **Remember where you left off.** A private note stays on this device. For a party note, press **Done** to share it. **Story and discoveries** records people and places you have found. After seven days away, **Last time…** can show a recap written by the author. The **Journey record** shows your progress through the book.
 
@@ -46,7 +46,7 @@ The **Waybound mod** has one JAR per Minecraft version, containing both supporte
 ### Install safely
 
 1. Close Minecraft and stop the server.
-2. **Back up the complete world and configuration** before upgrading. [Moving from 1.1 to 2.0](Server-Administration#upgrade-from-waybound-11-to-20) changes the save format.
+2. **Back up the complete world and configuration** before upgrading. [Updating to 2.1](Server-Administration#update-to-waybound-21) keeps the 2.0 save format. Moving from 1.1 is a one-way upgrade.
 3. Put the matching JAR in the instance’s `mods` folder. Install **Fabric API** when using Fabric.
 4. Start a disposable world first, then check the journal and required pack integrations.
 
@@ -66,11 +66,13 @@ Choose the file for your Minecraft version, then check its loader and dependenci
 
 Default, MMORPG and Simple show the same quests in three different ways.
 
+In **Settings → Look → Chapter size**, choose how the chapter sidebar and top picker look. **Default** restores the 1.1 spacing, with 16-pixel icons and room for long names to wrap. **Compact** keeps the single-line rows and 12-pixel icons from 2.0. **Expanded** uses 20-pixel icons and more space. This preference leaves the menu scale, quest icons and saved sidebar widths alone.
+
 ### Pick the view that suits your pack
 
 | Layout | How it works |
 | --- | --- |
-| **Quest tree** (Default) | Drag to pan and scroll to zoom. **Fit chapter** or **Home** frames the whole chapter. Use **Ctrl+Tab** to switch chapters. |
+| **Quest tree** (Default) | Drag to pan and scroll to zoom. **Centre** or **Home** frames the whole chapter. Use **Ctrl+Tab** to switch chapters. |
 | **Chapters and details** (MMORPG) | A chapter/collection view with a quest list and a separate detail area when the window has room. Default and Expanded entry styles control list density. |
 | **List** (Simple) | Scan a list with icons, status and progress. Open a quest, then use Back or Escape to return to the same place. |
 
@@ -84,7 +86,7 @@ Use **Tab** to focus controls. **Shift+F10** opens actions for a focused quest i
 
 ### Tracker and notifications
 
-Pin a quest from its details. The pin fills gold when the quest is on your HUD. Your journal layout determines how pinned quests appear.
+Select a quest and use the **pin** on the left of the footer to pin or unpin it. A gold pin means the quest is on your HUD. Hover over **Rewards** to see how many are ready. Your journal layout determines how pinned quests appear.
 
 | Default | MMORPG | Simple |
 | --- | --- | --- |
