@@ -1,3 +1,11 @@
+## Update to Waybound 2.1
+
+**From 2.0**, stop the game and server, then back up the world and configuration. On a copy, replace the JAR on the server and all clients, keeping the same Minecraft version and loader. Fabric also needs Fabric API. Open the existing book and check your chapters, party progress, pins and outstanding rewards. No reimport is needed.
+
+The chapter list starts at **Default**. Choose **Settings → Look → Chapter size → Compact** for the spacing used in 2.0.
+
+**From 1.1**, follow the backup and verification steps below. The one-way save upgrade introduced in 2.0 also applies to 2.1.
+
 ## Upgrade from Waybound 1.1 to 2.0
 
 **Stop the game or server and back up the whole world first.** Waybound 2.0 upgrades the progress format to schema 6. Keep the complete 1.1 backup and mod set for rollback. Opening a converted world with 1.1 is unsafe.
