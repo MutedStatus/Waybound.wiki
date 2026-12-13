@@ -15,7 +15,7 @@ Use Ponder’s **Back** control to return to the quest. On older Create Fabric, 
 ### Place an item or machine preview
 
 1. In the Default tree editor, right-click the canvas and choose **Add item model**.
-2. Choose an item or block, drag it into position and set its display dimensions. Press **Done** to publish safe edits in the current world or save privately when **Work in a draft** is enabled.
+2. Choose an item or block and drag it into position. Set its display dimensions. To keep working without publishing, turn on **Draft mode** in Pack creator. In live editing with publish access, **Done** publishes safe changes to this world.
 3. Use **Preview Ponder scene** for an item with a lesson. Players can open the lesson from the placed model too.
 
 To show an assembly, create a machine objective first. In the decoration, choose **Machine layout → Copy from an objective**. The anchor and parts move and resize together. This saves an independent snapshot, so copy it again after changing the objective’s design. Decoration visibility settings let you reveal it later.
@@ -35,6 +35,8 @@ All three use amount **1** and retain completion once earned. The server checks 
 Choose `create:mechanical_press` as the anchor. In **Parts relative to the anchor**, enter `0,-2,0=create:basin`. This leaves space for the press head. Use an inspection objective with a **16 RPM** minimum to require power. A build objective can unlock that inspection as the next step.
 
 Each part uses `x,y,z=namespace:block`. Separate entries with semicolons. A layout supports up to 16 additional parts within 16 blocks per axis and accepts all four horizontal rotations. Addon blocks can be anchors or parts. A positive RPM needs an anchor exposing Create’s kinetic block entity API.
+
+For a structure that only needs the right blocks in the right places, try [Build pattern](Objectives-and-Rewards#machines-and-energy). Turn on **Show ghost at anchor** to show missing blocks in the world. In Create, use **inspect a machine** to check that the press is running.
 
 ### Choose what you want to measure
 
