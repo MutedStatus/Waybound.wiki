@@ -16,7 +16,7 @@ A fixed destination can point to a dungeon, boss arena or quest giver beyond loa
 
 JourneyMap displays a large gold **!** for a quest destination. As you zoom out, nearby markers group together. Xaero uses its own map markers. On supported full-screen maps, select a single quest marker to open its journal entry. A shared marker opens a list with each quest’s icon, coordinates and progress. Select a quest from the list to read it. These temporary quest markers leave your saved waypoints intact.
 
-Compatibility is specific to the **installed map version and loader**. The integration status distinguishes available, missing and unsupported adapters. Do not infer one target’s support from another or install an arbitrary map release expecting identical behaviour.
+Check **Integrations** in Pack creator’s advanced tools for the installed map and loader. On Xaero, Waybound now checks for the map functions it needs. If the integration reports a missing function, check the installed map version before changing a quest. If the map works but one marker is missing, check the quest’s visibility, destination and completion state.
 
 ### Browser maps
 
@@ -50,6 +50,8 @@ The optional browser map displays **authorized** Player, Party and Community que
 ### Sessions and privacy
 
 **Keep Minecraft connected**. Each player can hold **two browser sessions**, with a fixed configurable lifetime of 60–3,600 seconds. Logging out of the browser map ends that session. Use `/waybound web revoke` to revoke your codes and all your sessions. Disconnect, pack replacement, affected membership changes, service reload and server stop invalidate authorization. Old game projections become unavailable after 30 seconds.
+
+Idle browser sessions stop requesting updates. If the map is stale when you return, check that you’re still connected and that the session is valid. Request a fresh code if it has expired.
 
 The page receives filtered quest data, not raw definitions, reward commands, dialogue actions, player UUIDs, party rosters or hidden links. It has no player-ID selector for reading another player’s state.
 
