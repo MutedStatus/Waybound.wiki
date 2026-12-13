@@ -1,21 +1,14 @@
-## Update to Waybound 2.1
+<a name="update-to-waybound-21"></a><a name="upgrade-from-waybound-11-to-20"></a>
 
-**From 2.0**, stop the game and server, then back up the world and configuration. On a copy, replace the JAR on the server and all clients, keeping the same Minecraft version and loader. Fabric also needs Fabric API. Open the existing book and check your chapters, party progress, pins and outstanding rewards. No reimport is needed.
+## Update from Waybound 1.1 to 2.1
 
-The chapter list starts at **Default**. Choose **Settings → Look → Chapter size → Compact** for the spacing used in 2.0.
+**Back up your world first.** The save upgrade is one way. To return to 1.1, restore the full backup with the original mods. Never open the updated world in 1.1.
 
-**From 1.1**, follow the backup and verification steps below. The one-way save upgrade introduced in 2.0 also applies to 2.1.
+1. **Make a test copy.** Stop the game or server. Back up the whole world, `config/waybound/`, client settings, key bindings, artwork and mods. Verify the backup and test on a separate copy.
+2. **Install Waybound 2.1.** Keep the same Minecraft version and loader. Replace the old JAR on the server and every client. Fabric also needs the matching Fabric API.
+3. **Check your Quest Book.** Open the existing book without importing it again. Check partial progress, party members, pins, claimed and unclaimed rewards, board offers and drafts. Restart, rejoin and check again before updating the live world.
 
-## Upgrade from Waybound 1.1 to 2.0
-
-**Stop the game or server and back up the whole world first.** Waybound 2.0 upgrades the progress format to schema 6. Keep the complete 1.1 backup and mod set for rollback. Opening a converted world with 1.1 is unsafe.
-
-1. Copy the stopped world, `config/waybound/`, client preferences, key bindings, artwork and mod list. Verify the backup and test on a separate copy.
-2. Keep the same Minecraft version and loader. Replace the Waybound file on the server and every client. The 2.0 network protocol is 27. Fabric also needs the matching Fabric API.
-3. Open the world’s existing book. **Skip the FTB importer** when upgrading a Waybound world. Compare a partially completed quest, party roster, pins, claimed and unclaimed rewards, board offers and any unpublished draft.
-4. Restart the test server, rejoin and check those records again. Read the log before using the update on the live world. If you need to go back, restore the entire pre-upgrade backup together.
-
-An older book starts with the guild, villagers and boards enabled unless it specifies otherwise. Existing boards keep their configured quests. [Choose which features players can use](Creating-a-Quest-Book#choose-which-features-to-use).
+Existing boards keep their quests. Guilds, Questing Villagers and Quest Boards start enabled unless your book says otherwise. [Choose which features players can use](Creating-a-Quest-Book#choose-which-features-to-use).
 
 ### Changing Minecraft versions
 
