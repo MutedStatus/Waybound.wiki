@@ -8,7 +8,9 @@ Choose a **layout** to change where quests appear. Choose a **theme** to change 
 
 Open Settings in the journal, through **Mod Menu** on Fabric or from the Forge or NeoForge mod list. Use **Look** to compare layout previews. Some controls only work when the journal is open in a world.
 
-In **Settings → Look**, choose the theme, layout, quest icon size, background and inventory book button. Use **Tracker and messages** for tracker size and position. Changes are saved on this device. Switching layouts keeps your progress.
+In **Settings → Look**, choose the theme, layout, chapter size, quest icon size, background and inventory book button. Use **Tracker and messages** for tracker size and position. Changes are saved on this device. Switching layouts keeps your progress.
+
+Use **Settings → Look → Chapter size** to adjust the sidebar and the chapter picker across all three layouts. **Default** wraps long names. **Compact** keeps a single line per chapter. **Expanded** gives each chapter more space and a larger icon. The size of quest icons on the tree stays the same.
 
 Under **Settings → Look → Row backgrounds**, **Off** (the default) shows the journal panel behind objectives, rewards and chapter captions. Choose **Theme** for the journal palette, **Dark** to shade the row, **White** to lighten it, or **On hover** to highlight only the row under the pointer. The setting carries across all three layouts.
 
@@ -18,7 +20,7 @@ In the **Minecraft** theme, hearts, gears and other built-in shapes keep their o
 
 Open **Settings → Look → Canvas background**. The same choice applies while arranging a chapter in the editor.
 
-- **Blurred world** is the default in 2.0. It softens the world behind the tree and applies a 68% tint in the theme colour.
+- **Blurred world** is the default. It softens the world behind the tree and applies a 68% tint in the theme colour.
 - **Dim world** keeps the scene sharp with a 75% tint. A saved **Semi-transparent** choice from 1.1 becomes **Dim world**. Saved **Solid color** and **Scenery** choices carry over.
 - **Solid color** fills the canvas. With a Minecraft GUI pack, the fill takes its color from the inventory slots.
 - **Scenery** uses the chapter’s static texture, an assigned animated background, or the resource pack’s panorama. A previously enabled scenery setting carries forward on upgrade.
@@ -92,7 +94,7 @@ When distributing a modpack, include the published `config/waybound/quests/pack.
 
 ### Capacity and failures
 
-Artwork export allows up to 1,024 files, 8 MiB per PNG and 32 MiB of artwork in total. Images are limited to 8,192 pixels per side and 16 megapixels. The 2.0 portable importer accepts up to **122 MiB on disk** and **121 MiB unpacked**. The book’s `pack.json` still needs to fit within **32 MiB**. Check the import preview for entry and resource limits.
+Artwork export allows up to 1,024 files, 8 MiB per PNG and 32 MiB of artwork in total. Images are limited to 8,192 pixels per side and 16 megapixels. The portable importer accepts up to **122 MiB on disk** and **121 MiB unpacked**. The book’s `pack.json` still needs to fit within **32 MiB**. Check the import preview for entry and resource limits.
 
 A failed Read ZIP clears the stale preview/action. Correct the path and read again in the same window; the existing draft stays intact until an accepted import.
 
